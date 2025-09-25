@@ -8,7 +8,7 @@ Raid Den Crystals are spawned during world generation and have the following pro
 
 By default, these values are set so that placing down the item itself will not generate a new raid.
 
-See LINK TO COMMANDS to manually spawn a raid den.
+See [[Commands | Commands#Raid Den Command]] to manually spawn a raid den.
 
 ### Raid Home Crystal
 This block only spawns in the raid dimension as a way to bridge the connection between the original raid den crystal and the raid dimension, and is masked as a regular raid den crystal.
