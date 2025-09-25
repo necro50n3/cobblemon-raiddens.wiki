@@ -19,3 +19,16 @@ Spawns the raid den with a random boss of a specified bucket. LINK TO BUCKET.
 Sets the cycle mode of the raid den. See [[Configuration | Configuration#Common Config]]. Specifying a bucket will always set the raid den to bucket mode.
 ### Can Reset
 Sets whether the raid den can be reset.
+
+# Admin Commands
+## Reset Clears
+You can reset the raid clears for either a player, a certain raid den, or a player for a specific raid den. The dimension parameter is only required on server consoles, and will default to the command user's dimension.
+- ``/crd resetclears <player>``
+- ``/crd resetclears <position> <dimension>``
+- ``/crd resetclears <player> <position> <dimension>``
+## Remove
+Use ``/crd remove <dimension>`` to remove any hanging dimension that weren't properly deleted during gameplay.
+
+# Debug/Other Commands
+## Refresh
+If you are stuck and unable to enter raids for any reason, you can use ``/crd refresh`` to refresh. Admins can use ``/crd refresh <player>`` to target a specific player.
