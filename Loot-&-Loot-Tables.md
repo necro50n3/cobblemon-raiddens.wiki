@@ -5,7 +5,7 @@ Each tier has its own specific loot table and is where the main loot comes from.
 
 ## Feature-Based Loot Tables
 You can specify loot that can appear in Dynamax, Mega and Tera raids.
-By default, mega raids do not have extra loot from here while by default dynamax and tera raids are defined by a function which depends on the tier (and type for tera) and are not customisable.
+By default, mega raids do not have extra loot, while dynamax and tera raids are defined by a function which depends on the tier (and type for tera) and are not customisable. If you want to make changes to the latter two, you may need to use predicate (see below).
 
 ### Dynamax
 <details closed>
