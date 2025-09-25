@@ -78,7 +78,7 @@ The gems.json loot table is used to get the Cobblemon Type Gem for the correspon
 </details>
 
 # Loot Predicates
-When defining tier or feature loot tables, you can define conditional predicates for extra customisation or fine tuning. Note that relying on predicates can get very messy, very quickly.
+When defining tier or feature loot tables, you can define conditional predicates for extra customisation or fine tuning. Note that relying on predicates can get very messy, very quickly, and the raid pouch will need to be in the player's main hand.
 
 ## Tier Predicate
 The loot table entry will only roll if the tier matches the predicate.
