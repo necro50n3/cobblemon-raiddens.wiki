@@ -1,12 +1,12 @@
 There are three config files for Raid Dens.
 
-### Client Config
+## Client Config
 Allows you to toggle the beam displays for raids depending on what tier they are.
 
-### Move Config
+## Move Config
 Blacklists certain moves from being used during raid battles which can be used to exploit the battle in your favour. This file should not be edited unless you need to add additional moves from other mods.
 
-### Common Config
+## Common Config
 This is the main config that affects raid dens.
 <details closed>
 <summary>enable_spawning</summary>
