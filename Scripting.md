@@ -1,0 +1,24 @@
+# Scripts
+When creating a raid boss, you can define scripts, which are actions that the raid boss will do at a certain point in the battle, making the boss fight even harder.
+
+## Adding Scripts
+Scripts are defined using a map which defines the trigger and then the action
+```
+{
+  "trigger1": "ACTION1",
+  "trigger2": "ACTION2"
+}
+```
+
+## Triggers
+There are currently two triggers
+- "turn:X": The action is triggered after turn X.
+- "hp:0.X": The action is triggered when the boss reaches X0% HP.
+
+## Actions
+- RESET_BOSS: Resets any stat **drops** from the raid boss.
+- RESET_PLAYER: Resets and stat **boosts** from players.
+- BOSS_STAT_X: Raises the raid boss's STAT by X stages. Only supports 1 or 2 stages.
+  - STAT: ATK / DEF / SPA / SPD / SPE / ACC / EVA
+  - X: 1 / 2
+- PLAYER_STAT_X: Same as BOSS_STAT_X except it lowers the players' STAT by X stages.
