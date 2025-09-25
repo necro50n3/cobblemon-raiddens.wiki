@@ -22,9 +22,7 @@ If a dimension is not defined here it will default to the overworld weights, or 
 
 <details closed>
 <summary>requires_key</summary>
-Whether raids require key items to join.
-
-LINK TO KEY
+Whether raids require key items to join. See [[ Raid Den Keys ]].
 </details>
 
 <details closed>
