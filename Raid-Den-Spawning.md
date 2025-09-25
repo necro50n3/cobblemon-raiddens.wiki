@@ -1,4 +1,4 @@
-Raid Dens are spawned as a Placed Feature (like Trees, Bushes, etc.) and can be configured using a data pack.
+Raid Dens are spawned as a Placed Feature (like Trees, Bushes, etc.) and can be configured using a data pack. Raid Dens require sky access to be able to spawn.
 
 ## Modifying Spawns
 <details open>
@@ -29,6 +29,7 @@ Raid Dens are spawned as a Placed Feature (like Trees, Bushes, etc.) and can be 
 ## Dimensions
 <details open>
 <summary>Raid den spawns are determined using the biome tag #cobblemonraiddens:raid_spawnable.</summary>
+Due to the aforementioned spawning requirements, raid dens cannot spawn in the Nether or any custom dimension without sky access.
 <pre><code>data/cobblemonraiddens/tags/worldgen/biome/raid_spawnable.json
 {
   "values": [
