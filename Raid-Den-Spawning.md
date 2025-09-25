@@ -39,7 +39,5 @@ Raid Dens are spawned as a Placed Feature (like Trees, Bushes, etc.) and can be 
 </details>
 
 ### Configuration
-The default behaviour of raid dens can be configured in the common config.
+The default behaviour of raid dens can be configured in the common config. See [[Configuration | Configuration#Common Config]].
 Note that for cycle mode, only newly generated raid dens will reflect the changes made.
-
-LINK TO CONFIG PAGE
