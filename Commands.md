@@ -14,7 +14,7 @@ Specifies the specific raid boss that is spawned with the raid den.
 ### Tier
 Spawns the raid den with a random boss of the specified tier.
 ### Bucket
-Spawns the raid den with a random boss of a specified bucket. LINK TO BUCKET.
+Spawns the raid den with a random boss of a specified bucket. See [[ Raid Buckets ]].
 ### Cycle Mode
 Sets the cycle mode of the raid den. See [[Configuration | Configuration#Common Config]]. Specifying a bucket will always set the raid den to bucket mode.
 ### Can Reset
