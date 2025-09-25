@@ -2,6 +2,8 @@
 ### Table of Contents
 - **Game Mechanics**
   - [[ The Raid Den Block ]]
+  - [[ Raid Den Spawning ]]
+  - [[ Raiding ]]
   - [[ Configuration ]]
   - [[ Commands ]]
 - **Customisation**
@@ -9,3 +11,5 @@
   - [[ Raid Den Keys ]]
   - [[ Raid Buckets ]]
   - [[ Scripting ]]
+  - [[ Loot & Loot Tables ]]
+  - [[ Custom Events ]]
