@@ -1,0 +1,31 @@
+This is a **MOD ADDON ONLY** feature. There are three events that are fired.
+
+## Raid Join Event
+A cancellable event that is fired right before a player joins or hosts a raid.
+
+Parameters:
+```
+ServerPlayer player
+RaidBoss raidBoss
+boolean isHost
+```
+
+## Raid Battle Start Event
+A non-cancellable event that is fired when a player starts their raid battle.
+
+Parameters:
+```
+ServerPlayer player
+RaidBoss raidBoss
+PokemonBattle battle
+```
+
+## Raid End Event
+A non-cancellable event that is fired when the raid is completed.
+
+Parameters:
+```
+ServerPlayer player
+RaidBoss raidBoss
+boolean isWin
+```
