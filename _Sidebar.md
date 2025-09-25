@@ -1,3 +1,4 @@
+# [[ Home ]]
 # Table of Contents
 - **Game Mechanics**
   - [[ The Raid Den Block ]]
