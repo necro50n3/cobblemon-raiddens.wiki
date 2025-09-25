@@ -1,10 +1,10 @@
 # Table of Contents
-- Game Mechanics
+- ## Game Mechanics
   - [[ The Raid Den Block ]]
   - Raiding
   - [[ Configuration ]]
   - [[ Commands ]]
-- Customisation
+- ## Customisation
   - [[ The Raid Boss ]]
   - [[ Raid Den Keys ]]
   - [[ Raid Buckets ]]
