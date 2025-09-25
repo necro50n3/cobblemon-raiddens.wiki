@@ -2,7 +2,6 @@
 ### Table of Contents
 - **Game Mechanics**
   - [[ The Raid Den Block ]]
-  - Raiding
   - [[ Configuration ]]
   - [[ Commands ]]
 - **Customisation**
