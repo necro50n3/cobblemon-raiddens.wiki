@@ -1,0 +1,21 @@
+# Raid Den Commands
+Raid Dens can be generated using the ``/crd dens`` command, which has a lot options.
+
+## Player vs Console Commands
+When a player uses the command it will automatically default to the dimension they are currently in with ``/crd dens <position>``.
+
+When a server console uses the command, it will need to specify the dimension using ``/crd dens <position> <dimension>``.
+
+After the position (and dimension), if you end the command there it will generate a raid den with a random raid boss and default parameters. You can then configure it further with more options.
+
+## More Options
+### Boss
+Specifies the specific raid boss that is spawned with the raid den.
+### Tier
+Spawns the raid den with a random boss of the specified tier.
+### Bucket
+Spawns the raid den with a random boss of a specified bucket. LINK TO BUCKET.
+### Cycle Mode
+Sets the cycle mode of the raid den. See [[Configuration | Configuration#Common Config]]. Specifying a bucket will always set the raid den to bucket mode.
+### Can Reset
+Sets whether the raid den can be reset.
