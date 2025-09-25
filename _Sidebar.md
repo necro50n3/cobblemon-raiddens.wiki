@@ -6,7 +6,7 @@
   - [[ Configuration ]]
   - [[ Commands ]]
 - **Customisation**
-  - [[ TRaid Bosses ]]
+  - [[ Raid Bosses ]]
   - [[ Raid Den Keys ]]
   - [[ Raid Buckets ]]
   - [[ Scripting ]]
