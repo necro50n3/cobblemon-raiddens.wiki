@@ -1,0 +1,11 @@
+# Table of Contents
+- Game Mechanics
+  - [[ The Raid Crystal ]]
+  - Raiding
+  - [[ Configuration ]]
+  - [[ Commands ]]
+- Customisation
+  - [[ The Raid Boss ]]
+  - [[ Raid Den Keys ]]
+  - [[ Raid Buckets ]]
+  - [[ Scripting ]]
