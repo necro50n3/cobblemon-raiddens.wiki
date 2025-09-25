@@ -8,24 +8,46 @@ You can specify loot that can appear in Dynamax, Mega and Tera raids.
 By default, mega raids do not have extra loot from here while by default dynamax and tera raids are defined by a function which depends on the tier (and type for tera) and are not customisable.
 
 ### Dynamax
-Max Mushrooms
-| Tiers | Min Roll | Max Roll |
-|-------|----------|----------|
-|  1-2  |    0     |    1     |
-|  3-4  |    0     |    2     |
-|   5   |    1     |    2     |
-|   6   |    2     |    3     |
-|   7   |    3     |    3     |
+<details closed>
+<summary>Max Mushrooms</summary>
+<table>
+  <thead>
+    <tr>
+      <th>Tiers</th>
+      <th>Min Roll</th>
+      <th>Max Roll</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1-2</td><td>0</td><td>1</td></tr>
+    <tr><td>3-4</td><td>0</td><td>2</td></tr>
+    <tr><td>5</td><td>1</td><td>2</td></tr>
+    <tr><td>6</td><td>2</td><td>3</td></tr>
+    <tr><td>7</td><td>3</td><td>3</td></tr>
+  </tbody>
+</table>
+</details>
 
 ### Tera
-Tera Shards
-| Tiers | Min Roll | Max Roll |
-|-------|----------|----------|
-|  1-2  |    1     |    3     |
-|  3-4  |    2     |    5     |
-|   5   |    5     |    10    |
-|   6   |    10    |    20    |
-|   7   |    30    |    30    |
+<details closed>
+<summary>Tera Shards</summary>
+<table>
+  <thead>
+    <tr>
+      <th>Tiers</th>
+      <th>Min Roll</th>
+      <th>Max Roll</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1-2</td><td>1</td><td>3</td></tr>
+    <tr><td>3-4</td><td>2</td><td>5</td></tr>
+    <tr><td>5</td><td>5</td><td>10</td></tr>
+    <tr><td>6</td><td>10</td><td>20</td></tr>
+    <tr><td>7</td><td>30</td><td>30</td></tr>
+  </tbody>
+</table>
+</details>
 
 ## Boss-Specific Loot Tables
 When [[ creating a raid boss | Raid Bosses#Defining a Raid Boss ]], you have the option to set a specific loot table for the boss which is added onto the tier and feature loot tables. The naming convention and location is up to you, but the official addons for Mega, Legendary and Mythicals have it at "cobblemonraiddens:raid/boss/name".
