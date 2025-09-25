@@ -49,7 +49,7 @@ Determines what can be cycled between resets. Changing this config will only app
 <li>LOCK_TIER: Locks the den to the current tier but cycles the raid boss and type.</li>
 <li>LOCK_BOTH: Locks the den to the current tier and type but cycles the boss.</li>
 <li>NONE: The raid boss stays the same between resets.</li>
-<li>BUCKET: Locks the den to only pool from its assigned raid pool. LINK TO BUCKET</li>
+<li>BUCKET: Locks the den to only pool from its assigned raid pool. See [[ Raid Buckets ]]</li>
 </ul>
 </details>
 
