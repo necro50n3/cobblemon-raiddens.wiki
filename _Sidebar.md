@@ -1,6 +1,6 @@
 # Table of Contents
 - Game Mechanics
-  - [[ The Raid Crystal ]]
+  - [[ The Raid Den Block ]]
   - Raiding
   - [[ Configuration ]]
   - [[ Commands ]]
