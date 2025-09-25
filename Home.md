@@ -4,7 +4,7 @@ Welcome to the Cobblemon Raid Dens Wiki!
 - **Game Mechanics**
   - [[ The Raid Den Block ]]
   - [[ Raid Den Spawning ]]
-  - Raiding
+  - [[ Raiding ]]
   - [[ Configuration ]]
   - [[ Commands ]]
 - **Customisation**
