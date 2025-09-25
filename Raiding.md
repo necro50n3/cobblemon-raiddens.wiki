@@ -24,5 +24,7 @@ When the raid boss is defeated, players will have the option to catch the raid b
 
 When catching the raid boss, the player will need to be holding the Pokeball.
 
+Players will also receive a Raid Pouch upon victory, which contains bonus rewards for completing the raid. For reward customisations, see [[ Loot & Loot Tables ]].
+
 # Fainting
 If you have fainted to the raid boss you won't be able to rejoin but don't worry, as long as the party clears you will still be able to receive all the rewards!
