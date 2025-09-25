@@ -1,6 +1,6 @@
 Raid Dens are spawned as a Placed Feature (like Trees, Bushes, etc.) and can be configured using a data pack.
 
-### Modifying Spawns
+## Modifying Spawns
 <details open>
 <summary>You can modify the spawn rate of raid dens by editing this file in a data pack.</summary>
 <pre><code>data/cobblemonraiddens/worldgen/placed_feature/raid_den_placed.json
@@ -26,7 +26,7 @@ Raid Dens are spawned as a Placed Feature (like Trees, Bushes, etc.) and can be 
 </code></pre>
 </details>
 
-### Dimensions
+## Dimensions
 <details open>
 <summary>Raid den spawns are determined using the biome tag #cobblemonraiddens:raid_spawnable.</summary>
 <pre><code>data/cobblemonraiddens/tags/worldgen/biome/raid_spawnable.json
@@ -38,6 +38,6 @@ Raid Dens are spawned as a Placed Feature (like Trees, Bushes, etc.) and can be 
 </code></pre>
 </details>
 
-### Configuration
+## Configuration
 The default behaviour of raid dens can be configured in the common config. See [[Configuration | Configuration#Common Config]].
 Note that for cycle mode, only newly generated raid dens will reflect the changes made.
