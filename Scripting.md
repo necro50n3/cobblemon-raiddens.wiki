@@ -17,7 +17,7 @@ There are currently two triggers
 
 ## Actions
 - RESET_BOSS: Resets any stat **drops** from the raid boss.
-- RESET_PLAYER: Resets and stat **boosts** from players.
+- RESET_PLAYER: Resets any stat **boosts** from players.
 - BOSS_STAT_X: Raises the raid boss's STAT by X stages. Only supports 1 or 2 stages.
   - STAT: ATK / DEF / SPA / SPD / SPE / ACC / EVA
   - X: 1 / 2
