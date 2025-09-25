@@ -11,5 +11,5 @@ Welcome to the Cobblemon Raid Dens Wiki!
   - [[ Raid Den Keys ]]
   - [[ Raid Buckets ]]
   - [[ Scripting ]]
-  - Loot & Loot Tables
-  - Custom Events
+  - [[ Loot & Loot Tables ]]
+  - [[ Custom Events ]]
