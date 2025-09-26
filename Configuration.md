@@ -41,7 +41,8 @@ If a dimension is not defined here it will default to the overworld weights, or 
 
 <details closed>
 <summary>cycle_mode</summary>
-<pre><code>Determines what can be cycled between resets. Changing this config will only apply the change to newly generated raid dens.
+<pre><code>Determines what can be cycled between resets.
+Changing this config will only apply the change to newly generated raid dens.
 - ALL: Cycles everything between resets.
 - LOCK_TYPE: Locks the den to the current elemental type but cycles the raid boss and tier.
 - LOCK_TIER: Locks the den to the current tier but cycles the raid boss and type.
