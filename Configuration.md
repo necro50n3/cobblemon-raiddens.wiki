@@ -59,7 +59,12 @@ Changing this config will only apply the change to newly generated raid dens.
 
 <details closed>
 <summary>tier_level</summary>
-<pre><code>The default Pokemon level by tier.</code></pre>
+<pre><code>The default raid boss level by tier.</code></pre>
+</details>
+
+<details closed>
+<summary>tier_reward_level</summary>
+<pre><code>The default reward Pokemon level by tier.</code></pre>
 </details>
 
 <details closed>
