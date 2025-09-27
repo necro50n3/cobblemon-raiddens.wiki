@@ -51,4 +51,4 @@ data/cobblemonraiddens/raid/den_pool/default.json
 ```
 
 # Structure Pools
-You can add more pools by following the same format as above and putting them in ``modid/raid/den_pool/name.json``. When a boss is generated, either on crystal spawn or after a reset, it will randomly select from one of the structures it's been assigned, including any from an assigned structure pool. You can assign a structure to the boss with the tag ``#modid:name``.
+You can add more pools by following the same format as above and putting them in the ``raid/den_pool`` namespace (i.e. ``modid/raid/den_pool/name.json``). When a boss is generated, either on crystal spawn or after a reset, it will randomly select from one of the structures it's been assigned, including any from an assigned structure pool. You can assign a structure to the boss with the tag ``#modid:name``.
