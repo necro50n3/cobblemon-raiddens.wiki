@@ -36,7 +36,7 @@ Once you have created a valid structure, you must save the NBT under ``structure
 There are two ways you can make your structure spawn.
 
 ## Raid Bosses
-You can assign raid den structures when creating a [[ raid boss | Raid Bosses ]]. Adding the resource location (i.e. ``modid:raid_den/xxx``) will allow raid bosses to generate randomly in any of its entries. You can also define a structure pool (See below) by prefixing the entry with a hash "#".
+You can assign raid den structures when creating a [[ raid boss | Raid Bosses ]]. Adding the resource location (i.e. ``modid:raid_den/xxx``) will allow raid bosses to generate randomly in any of its entries. You can also assign a structure pool (See below) by prefixing the entry with a hash "#".
 
 ## The Default Structure Pool
 For more information on structure pools see below.
