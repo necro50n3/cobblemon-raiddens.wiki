@@ -39,7 +39,6 @@ There are two ways you can make your structure spawn.
 You can assign raid den structures when creating a [[ raid boss | Raid Bosses ]]. Adding the resource location (i.e. ``modid:raid_den/xxx``) will allow raid bosses to generate randomly in any of its entries. You can also assign a structure pool (See below) by prefixing the entry with a hash "#".
 
 ## The Default Structure Pool
-For more information on structure pools see below.
 By default, all raid bosses will generate a raid den from the ``#cobblemonraiddens:default`` structure pool, which only contains the basic raid den structure. You can add new structures to this pool by following the tag format:
 ```
 data/cobblemonraiddens/raid/den_pool/default.json
