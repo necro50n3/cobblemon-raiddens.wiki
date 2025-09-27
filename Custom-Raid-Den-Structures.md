@@ -7,7 +7,7 @@ You do not need to add the raid crystal as that will be added in during generati
 Raid dens must face NORTH. Players will face north when spawning into the raid den, and likewise the raid boss will face South.
 
 ## NBT Requirements
-Raid dens also need extra NBT data with specific values to properly function. I highly recommend using a program such as [NBTExplorer](https://github.com/jaquadro/NBTExplorer) to easily manage this.
+Raid dens also need extra NBT data with specific values to properly function. I highly recommend using a program such as [NBTExplorer](https://github.com/jaquadro/NBTExplorer) or an IDE that allows editing NBTs to easily manage this.
 ```
 "raid_pois": CompoundTag
 ├── "offset_x": Double Tag
