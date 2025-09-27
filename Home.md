@@ -14,3 +14,4 @@ Welcome to the Cobblemon Raid Dens Wiki!
   - [[ Scripting ]]
   - [[ Loot & Loot Tables ]]
   - [[ Custom Events ]]
+  - [[ Custom Raid Den Structures ]]
