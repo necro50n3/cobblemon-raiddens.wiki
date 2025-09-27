@@ -1,4 +1,4 @@
-Raid Dens are spawned as a Placed Feature (like Trees, Bushes, etc.) and can be configured using a data pack. Raid Dens require sky access to be able to spawn.
+Raid Dens are spawned as a Placed Feature (like Trees, Bushes, etc.) and can be configured using a data pack. Raid Dens require sky access and at least one valid raid boss to be able to spawn.
 
 ## Modifying Spawns
 <details open>
