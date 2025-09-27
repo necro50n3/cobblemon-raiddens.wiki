@@ -7,9 +7,7 @@ The first person to find and enter the raid den becomes the host. Any subsequent
 The maximum number of players that can join a raid can be set in the [[ config | Configuration#Common Config ]].
 
 # Battling
-Pressing R at the raid boss will start a raid battle between the raid boss and the player. All players will be in their own 1v1 against the raid boss, but the boss's HP is shared across the party. 
-
-If you are struggling to start the battle, aim for the **bottom centre** of the boss. The distance required to start the battle is increased from Cobblemon, so you do not need to get closer to the boss.
+Pressing R at the raid boss will start a raid battle between the raid boss and the player. All players will be in their own 1v1 against the raid boss, but the boss's HP is shared across the party.
 
 # Cheers
 Cheers are special items that can drop from Tier 3+ raids. Each cheer has its own unique effect that triggers for the ENTIRE party.
