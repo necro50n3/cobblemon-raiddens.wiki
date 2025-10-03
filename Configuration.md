@@ -58,6 +58,11 @@ Changing this config will only apply the change to newly generated raid dens.
 </details>
 
 <details closed>
+<summary>multiplayer_health_multiplier</summary>
+<pre><code>The added HP multiplier when additional players join the raid battle.</code></pre>
+</details>
+
+<details closed>
 <summary>tier_level</summary>
 <pre><code>The default raid boss level by tier.</code></pre>
 </details>
@@ -70,6 +75,11 @@ Changing this config will only apply the change to newly generated raid dens.
 <details closed>
 <summary>tier_ivs</summary>
 <pre><code>The number of max IVs a raid Pokemon will have by tier.</code></pre>
+</details>
+
+<details closed>
+<summary>tier_currency</summary>
+<pre><code>How much currency, by tier, is rewarded for clearing a raid. Requires CobbleDollars.</code></pre>
 </details>
 
 <details closed>
