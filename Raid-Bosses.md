@@ -27,7 +27,8 @@
     "base_form": [],                         // same as raid_form except this will also apply to the reward Pokemon
     "loot_table": "modid:charizard",         // sets the raid boss's custom loot table (must be defined)
     "weight": 20.0,                          // default of 20.0
-    "is_catchable": true,                    // whether players can catch the raid boss after defeating it
+    "is_catchable": true,                    // (0.2.3 - 0.3.6) Whether the raid boss can be caught after being defeated
+    "max_catches": -1,                       // (0.3.7+) How many players are able to catch the raid boss after defeating it. Randomly rolled
     "health_multi": 0,                       // overrides the default health multiplier for this raid boss if the value is more than 0
     "shiny_rate": -1,                        // overrides the default raid shiny rate if the value is more than or equal to 0
     "script": {                              // custom boss battle events.
@@ -36,7 +37,9 @@
     "den": [                                 // the pool of raid den structures that can spawn with this raid boss
         cobblemonraiddens:raid_den/basic     // any specific raid den structure. note that all raid dens must be in the raid_den subfolder
         #cobblemonraiddens:default           // prefix with # to reference structure pools rather than specific structures
-    ]
+    ],
+    "key": "minecraft:diamond",              // unique key requirements for the raid boss. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>.
+    "currency": 100000                       // overrides the default currency reward if the value is more than or equal to 0. Requires CobbleDollars.
 }
 </code></pre>
 For more details on scripting, see [[ Scripting ]].
