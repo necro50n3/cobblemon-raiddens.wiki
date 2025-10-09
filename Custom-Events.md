@@ -29,3 +29,13 @@ ServerPlayer player
 RaidBoss raidBoss
 boolean isWin
 ```
+
+## Raid Den Spawn Event
+A non-cancellable event that is fired when a raid spawns or refreshes.
+
+Parameters:
+```
+ServerLevel level
+BlockPos blockPos
+RaidBoss raidBoss
+```
