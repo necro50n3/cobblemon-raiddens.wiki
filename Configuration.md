@@ -3,11 +3,23 @@ There are three config files for Raid Dens.
 ## Client Config
 Allows you to toggle the beam displays for raids depending on what tier they are.
 
-## Move Config
-Blacklists certain moves from being used during raid battles which can be used to exploit the battle in your favour. This file should not be edited unless you need to add additional moves from other mods.
+## Blacklist Config
+<details closed>
+<summary>pokemon</summary>
+<pre><code>Blacklists certain Pokemon from being used during raid battles.</code></pre>
+</details>
+<details closed>
+<summary>abilities</summary>
+<pre><code>Blacklists certain abilities from being used during raid battles.</code></pre>
+</details>
+<details closed>
+<summary>moves</summary>
+<pre><code>Blacklists certain moves from being used during raid battles which can be used to exploit the battle in your favour.
+This file should not be edited unless you need to add additional moves from other mods.</code></pre>
+</details>
 
 ## Common Config
-This is the main config that affects raid dens.
+Affects all raid dens.
 <details closed>
 <summary>enable_spawning</summary>
 <pre><code>Enable natural spawning of raid dens.</code></pre>
@@ -17,21 +29,6 @@ This is the main config that affects raid dens.
 <summary>dimension_tier_weights</summary>
 <pre><code>Weighted probability of each raid tier from Tier 1 to Tier 7 per dimension.
 If a dimension is not defined here it will default to the overworld weights, or the first one if there isn't one defined for the overworld.</code></pre>
-</details>
-
-<details closed>
-<summary>requires_key</summary>
-<pre><code>Whether raids require key items to join. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>.</code></pre>
-</details>
-
-<details closed>
-<summary>max_players</summary>
-<pre><code>The maximum number of players that can join a raid.</code></pre>
-</details>
-
-<details closed>
-<summary>max_clears</summary>
-<pre><code>The number of total clears a raid den can have before deactivating (until next reset).</code></pre>
 </details>
 
 <details closed>
@@ -52,44 +49,27 @@ Changing this config will only apply the change to newly generated raid dens.
 </code></pre>
 </details>
 
+## Tier Config
+Each tier has its own config to configure various settings.
+
 <details closed>
-<summary>tier_health_multiplier</summary>
-<pre><code>The default HP multiplier by tier.</code></pre>
+<summary>requires_key</summary>
+<pre><code>Whether raids require key items to join. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>.</code></pre>
 </details>
 
 <details closed>
-<summary>multiplayer_health_multiplier</summary>
-<pre><code>The added HP multiplier when additional players join the raid battle.</code></pre>
+<summary>all_require_unique</summary>
+<pre><code>Whether raids requiring a unique key require all players to have the key, or just the raid host. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>.</code></pre>
 </details>
 
 <details closed>
-<summary>tier_level</summary>
-<pre><code>The default raid boss level by tier.</code></pre>
+<summary>max_players</summary>
+<pre><code>The maximum number of players that can join a raid.</code></pre>
 </details>
 
 <details closed>
-<summary>tier_reward_level</summary>
-<pre><code>The default reward Pokemon level by tier.</code></pre>
-</details>
-
-<details closed>
-<summary>tier_ivs</summary>
-<pre><code>The number of max IVs a raid Pokemon will have by tier.</code></pre>
-</details>
-
-<details closed>
-<summary>tier_currency</summary>
-<pre><code>How much currency, by tier, is rewarded for clearing a raid. Requires CobbleDollars.</code></pre>
-</details>
-
-<details closed>
-<summary>shiny_rate</summary>
-<pre><code>The default shiny rate of raid bosses.</code></pre>
-</details>
-
-<details closed>
-<summary>ha_rate</summary>
-<pre><code>The chance for raid bosses to have their hidden ability.</code></pre>
+<summary>max_clears</summary>
+<pre><code>The number of total clears a raid den can have before deactivating (until next reset).</code></pre>
 </details>
 
 <details closed>
@@ -98,6 +78,57 @@ Changing this config will only apply the change to newly generated raid dens.
 </details>
 
 <details closed>
+<summary>ha_rate</summary>
+<pre><code>The chance for raid bosses to have their hidden ability.</code></pre>
+</details>
+
+<details closed>
 <summary>raid_party_size</summary>
 <pre><code>The max number of Pokemon a player can bring into a raid battle.</code></pre>
+</details>
+
+<details closed>
+<summary>health_multiplier</summary>
+<pre><code>The default HP multiplier.</code></pre>
+</details>
+
+<details closed>
+<summary>multiplayer_health_multiplier</summary>
+<pre><code>The added HP multiplier when additional players join the raid battle.</code></pre>
+</details>
+
+<details closed>
+<summary>boss_level</summary>
+<pre><code>The default raid boss level.</code></pre>
+</details>
+
+<details closed>
+<summary>reward_level</summary>
+<pre><code>The default reward Pokemon level.</code></pre>
+</details>
+
+<details closed>
+<summary>ivs</summary>
+<pre><code>The number of max IVs a raid Pokemon will have.</code></pre>
+</details>
+
+<details closed>
+<summary>shiny_rate</summary>
+<pre><code>The default shiny rate of raid bosses.</code></pre>
+</details>
+
+<details closed>
+<summary>currency</summary>
+<pre><code>How much currency is rewarded for clearing a raid. Requires CobbleDollars.</code></pre>
+</details>
+
+<details closed>
+<summary>max_catches</summary>
+<pre><code>The max number of Pokemon that can be caught from a raid battle.
+If there are more players than max catches, the players will be randomly rolled to determine who can catch.</code></pre>
+</details>
+
+<details closed>
+<summary>default_scripts</summary>
+<pre><code>The default script to add to raid bosses without a script.</code></pre>
 </details>
