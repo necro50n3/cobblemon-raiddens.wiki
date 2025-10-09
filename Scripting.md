@@ -22,3 +22,5 @@ There are currently two triggers
   - STAT: ATK / DEF / SPA / SPD / SPE / ACC / EVA
   - X: 1 / 2
 - PLAYER_STAT_X: Same as BOSS_STAT_X except it lowers the players' STAT by X stages.
+- SET_WEATHER: Sets the weather for 5 turns. (RAIN/SANDSTORM/SNOW/SUN).
+- SET_X_TERRAIN: Sets the terrain for 5 turns. (ELECTRIC/GRASSY/MISTY/PSYCHIC).
