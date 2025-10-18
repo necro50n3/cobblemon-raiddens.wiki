@@ -1,7 +1,14 @@
 There are three config files for Raid Dens.
 
 ## Client Config
-Allows you to toggle the beam displays for raids depending on what tier they are.
+<details closed>
+<summary>show_beam</summary>
+<pre><code>Allows you to toggle the beam displays for raids. Toggleable by tier.</code></pre>
+</details>
+<details closed>
+<summary>auto_accept_requests</summary>
+<pre><code>Automatically accept raid join requests sent to you.</code></pre>
+</details>
 
 ## Blacklist Config
 <details closed>
