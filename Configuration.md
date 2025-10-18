@@ -9,6 +9,10 @@ There are three config files for Raid Dens.
 <summary>auto_accept_requests</summary>
 <pre><code>Automatically accept raid join requests sent to you.</code></pre>
 </details>
+<details closed>
+<summary>enable_raid_logs</summary>
+<pre><code>Show raid logs during raids.</code></pre>
+</details>
 
 ## Blacklist Config
 <details closed>
