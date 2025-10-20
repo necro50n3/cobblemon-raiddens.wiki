@@ -39,3 +39,13 @@ ServerLevel level
 BlockPos blockPos
 RaidBoss raidBoss
 ```
+
+## Set Raid Boss Event
+A non-cancellable event that is fired before a raid spawns or refreshes.
+
+The raid boss can be changed by subscribing to this event.
+
+Parameters:
+```
+RaidBoss raidBoss
+```
