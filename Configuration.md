@@ -60,6 +60,25 @@ Changing this config will only apply the change to newly generated raid dens.
 </code></pre>
 </details>
 
+<details closed>
+<summary>max_clears_include_fails</summary>
+<pre><code>Whether failed raids count towards the max clears. Only triggers if the raid battle has already started.</code></pre>
+</details>
+
+<details closed>
+<summary>sync_rewards</summary>
+<pre><code>Whether the reward Pokemon attributes (IVs/Shiny/etc.) are synced between all players.
+Shiny raid bosses will appear shiny in the world if this is enabled.
+The shiny status is cached so players will not be able to reset the raid to reroll for shinies.</code></pre>
+</details>
+
+<details closed>
+<summary>cache_dimensions</summary>
+<pre><code>Caches raid dimensions instead of deleting them after a raid battle.
+Dimensions will be removed when the corresponding player logs off instead, or when the server shuts down.
+This will improve performance but in large servers may result in a lot of dimensions being generated.</code></pre>
+</details>
+
 ## Tier Config
 Each tier has its own config to configure various settings.
 
