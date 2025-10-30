@@ -36,6 +36,7 @@ There are three config files for Raid Dens.
 <pre><code>Blacklists certain moves from being used during raid battles which can be used to exploit the battle in your favour.
 This file should not be edited unless you need to add additional moves from other mods.</code></pre>
 </details>
+<details closed>
 <summary>commands</summary>
 <pre><code>Blacklists certain commands from being used during raid battles.</code></pre>
 </details>
