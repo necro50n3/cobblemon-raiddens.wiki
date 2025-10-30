@@ -26,3 +26,6 @@ Players will also receive a Raid Pouch upon victory, which contains bonus reward
 
 # Fainting
 If you have fainted to the raid boss you won't be able to rejoin but don't worry, as long as the party clears you will still be able to receive all the rewards!
+
+# Interacting with Blocks
+By default, players cannot break, place or interact with blocks other than the raid crystal, as well as a couple gravestone mods. You can modify this by adding a block to the `cobblemonraiddens:can_interact` block tag, which allows interactions with that block.
