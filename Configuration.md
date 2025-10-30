@@ -13,6 +13,14 @@ There are three config files for Raid Dens.
 <summary>enable_raid_logs</summary>
 <pre><code>Show raid logs during raids.</code></pre>
 </details>
+<details closed>
+<summary>raid_status_x / raid_status_y</summary>
+<pre><code>Set the relative position of the raid status overlay.</code></pre>
+</details>
+<details closed>
+<summary>raid_popup_x / raid_popup_y</summary>
+<pre><code>Set the relative position of the raid popup overlay.</code></pre>
+</details>
 
 ## Blacklist Config
 <details closed>
@@ -27,6 +35,9 @@ There are three config files for Raid Dens.
 <summary>moves</summary>
 <pre><code>Blacklists certain moves from being used during raid battles which can be used to exploit the battle in your favour.
 This file should not be edited unless you need to add additional moves from other mods.</code></pre>
+</details>
+<summary>commands</summary>
+<pre><code>Blacklists certain commands from being used during raid battles.</code></pre>
 </details>
 
 ## Common Config
@@ -77,6 +88,11 @@ The shiny status is cached so players will not be able to reset the raid to rero
 <pre><code>Caches raid dimensions instead of deleting them after a raid battle.
 Dimensions will be removed when the corresponding player logs off instead, or when the server shuts down.
 This will improve performance but in large servers may result in a lot of dimensions being generated.</code></pre>
+</details>
+
+<details closed>
+<summary>can_break</summary>
+<pre><code>Whether raid crystals can be broken. If a player is already in a raid the raid crystal will not be breakable.</code></pre>
 </details>
 
 ## Tier Config
