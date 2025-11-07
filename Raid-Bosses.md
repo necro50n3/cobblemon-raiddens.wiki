@@ -39,7 +39,8 @@
         #cobblemonraiddens:default           // prefix with # to reference structure pools rather than specific structures
     ],
     "key": "minecraft:diamond",              // unique key requirements for the raid boss. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>
-    "currency": 100000                       // overrides the default currency reward if the value is more than or equal to 0. Requires CobbleDollars
+    "currency": 100000,                      // overrides the default currency reward if the value is more than or equal to 0. Requires CobbleDollars
+    "raid_ai": "RANDOM"                      // sets the battle AI for the raid boss (RANDOM/STRONG/RCT). RCT requires RCT API.
 }
 </code></pre>
 For more details on scripting, see [[ Scripting ]].
