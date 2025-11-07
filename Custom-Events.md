@@ -27,6 +27,7 @@ Parameters:
 ```
 ServerPlayer player
 RaidBoss raidBoss
+Pokemon pokemon
 boolean isWin
 ```
 
