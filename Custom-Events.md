@@ -1,4 +1,4 @@
-This is a **MOD ADDON ONLY** feature. There are three events that are fired.
+This is a **MOD ADDON ONLY** feature intended for developers.
 
 ## Raid Join Event
 A cancellable event that is fired right before a player joins or hosts a raid.
@@ -48,4 +48,27 @@ The raid boss can be changed by subscribing to this event.
 Parameters:
 ```
 RaidBoss raidBoss
+```
+
+## Reward Pokemon Event
+A cancellable event that is fired before a player receives their reward Pokemon.
+
+The reward Pokemon can be modified with this event.
+
+Parameters:
+```
+ServerPlayer player
+Pokemon pokemon
+```
+
+## Open Pouch Event
+A cancellable event that is fired before a player opens a raid pouch.
+
+The reward items can be modified with this event.
+
+Parameters:
+```
+ServerPlayer player
+ItemStack pouch
+List<ItemStack> rewards
 ```
