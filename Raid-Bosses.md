@@ -38,12 +38,31 @@
         cobblemonraiddens:raid_den/basic     // any specific raid den structure. note that all raid dens must be in the raid_den subfolder
         #cobblemonraiddens:default           // prefix with # to reference structure pools rather than specific structures
     ],
-    "key": "minecraft:diamond",              // unique key requirements for the raid boss. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>.
-    "currency": 100000                       // overrides the default currency reward if the value is more than or equal to 0. Requires CobbleDollars.
+    "key": "minecraft:diamond",              // unique key requirements for the raid boss. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>
+    "currency": 100000                       // overrides the default currency reward if the value is more than or equal to 0. Requires CobbleDollars
 }
 </code></pre>
 For more details on scripting, see [[ Scripting ]].
 Note that for Tera and Dynamax raids to work properly, Mega Showdown needs to be installed.
 
 For more details on custom raid den structures, see [[ Custom Raid Den Structures ]].
+</details>
+
+# Boss Additions
+As of v0.4.6, you can now set boss additions in order to edit or create variants of existing raid bosses. More features will be included in 0.4.7. Variants created by boss additions are **final** cannot be edited by other boss additions.
+<details open>
+<summary>How to create a boss addition</summary>
+<pre><code>data/cobblemonraiddens/raid/boss_additions/example.json
+{
+    "include": [],                          // a list of raid bosses to apply the additions. Leave blank to apply to all
+    "exclude": [                            // a list of raid bosses to be excluded from the additions
+        "cobblemonraiddens:charizard"
+    ],
+    "additions": {                          // required. Follows the same structure as the raid boss json. See above. All fields are optional
+        ...
+    },
+    "replace": false,                       // whether the additions should edit the targeted raid boss or add a variant
+    "suffix": "example"                     // the suffix to add to the end of the raid boss ID. Required only when "replace" is false
+}
+</code></pre>
 </details>
