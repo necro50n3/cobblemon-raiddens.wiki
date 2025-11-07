@@ -179,3 +179,8 @@ If there are more players than max catches, the players will be randomly rolled 
 <summary>default_scripts</summary>
 <pre><code>The default script to add to raid bosses without a script.</code></pre>
 </details>
+
+<details closed>
+<summary>raid_ai</summary>
+<pre><code>The battle AI used by the raid boss (RANDOM/STRONG/RCT). RCT requires RCT API.</code></pre>
+</details>
