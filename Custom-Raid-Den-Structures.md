@@ -26,7 +26,7 @@ Raid dens also need extra NBT data with specific values to properly function. I 
 └── "player_z": Double Tag
 ```
 ### Offset
-The distance from the bottom corner of the structure to where the [[ Raid Home Crystal | The Raid Den Block#Raid Home Crystal  ]] will generate. The structure will generate with this location as (0, 0, 0), and the other two POIs will be based off these coordinates.
+The distance from where the [[ Raid Home Crystal | The Raid Den Block#Raid Home Crystal  ]] will generate to the bottom corner of the structure. The structure will generate with the Raid Crystal as (0, 0, 0), and the other two POIs will be based off these coordinates.
 
 ### Boss
 The position the raid boss will spawn in. Note that this should be the coordinates AFTER the offset has been applied.
