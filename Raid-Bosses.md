@@ -57,13 +57,17 @@ As of v0.4.6, you can now set boss additions in order to edit or create variants
 {
     "include": [],                          // a list of raid bosses to apply the additions. Leave blank to apply to all
     "exclude": [                            // a list of raid bosses to be excluded from the additions
-        "cobblemonraiddens:charizard"
+        "cobblemonraiddens:charizard",
+        "#cobblemonraiddens:pikachu"        // both include and exclude support boss tags
     ],
     "additions": {                          // required. Follows the same structure as the raid boss json. See above. All fields are optional
-        ...
+        ...,
+        "weight": 0.5                       // the weight is multiplied to the base weight rather than set
     },
     "replace": false,                       // whether the additions should edit the targeted raid boss or add a variant
     "suffix": "example"                     // the suffix to add to the end of the raid boss ID. Required only when "replace" is false
 }
 </code></pre>
 </details>
+
+If you do not want variants to be created from a raid boss (i.e. mega evolution raid bosses), you can add them to the `cobblemonraiddens:additions_blacklist` boss tag. This will not prevent edits from boss additions, only variants.
