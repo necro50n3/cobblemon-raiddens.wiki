@@ -35,8 +35,8 @@
         "turn:3": "RESET_BOSS"
     },
     "den": [                                 // the pool of raid den structures that can spawn with this raid boss
-        cobblemonraiddens:raid_den/basic,    // any specific raid den structure. note that all raid dens must be in the raid_den subfolder
-        #cobblemonraiddens:default           // prefix with # to reference structure pools rather than specific structures
+        "cobblemonraiddens:raid_den/basic",  // any specific raid den structure. note that all raid dens must be in the raid_den subfolder
+        "#cobblemonraiddens:default"         // prefix with # to reference structure pools rather than specific structures
     ],
     "key": "minecraft:diamond",              // unique key requirements for the raid boss. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>
     "currency": 100000,                      // overrides the default currency reward if the value is more than or equal to 0. Requires CobbleDollars
