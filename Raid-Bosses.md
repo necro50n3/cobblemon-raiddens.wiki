@@ -18,12 +18,12 @@
     "raid_tier": "TIER_FIVE",                // required
     "raid_type": "ROCK",                     // required. If the feature is set to TERA this also assigns the tera type
     "raid_feature": "MEGA",                  // whether a gimmick is present. Valid values are DEFAULT, TERA, DYNAMAX, MEGA
-    "raid_form": {                           // any raid boss-specific forms. The reward Pokemon will NOT have this form
+    "raid_form": [                           // any raid boss-specific forms. The reward Pokemon will NOT have this form
         {
             "name": "mega_evolution",        // non-x/y mega evolutions and regular dynamaxes do not need to be defined here
             "value": "mega_y"                // this should be the same "name=value" as when spawning a Pokemon with commands
         }
-    },
+    ],
     "base_form": [],                         // same as raid_form except this will also apply to the reward Pokemon
     "loot_table": "modid:charizard",         // sets the raid boss's custom loot table (must be defined)
     "weight": 20.0,                          // default of 20.0
@@ -35,7 +35,7 @@
         "turn:3": "RESET_BOSS"
     },
     "den": [                                 // the pool of raid den structures that can spawn with this raid boss
-        cobblemonraiddens:raid_den/basic     // any specific raid den structure. note that all raid dens must be in the raid_den subfolder
+        cobblemonraiddens:raid_den/basic,    // any specific raid den structure. note that all raid dens must be in the raid_den subfolder
         #cobblemonraiddens:default           // prefix with # to reference structure pools rather than specific structures
     ],
     "key": "minecraft:diamond",              // unique key requirements for the raid boss. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>
