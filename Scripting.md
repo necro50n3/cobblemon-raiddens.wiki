@@ -26,3 +26,6 @@ There are currently two triggers
   - X: RAIN / SANDSTORM / SNOW / SUN
 - SET_X_TERRAIN: Sets the terrain for 5 turns.
   - X: ELECTRIC / GRASSY / MISTY / PSYCHIC
+- USE_MOVE_M_X: Forces the raid boss to use a specific move.
+  - M: The specific move as one word, i.e. "SWORDSDANCE"
+  - X: The target of the move. Set as 1 for the player or 2 for the raid boss itself.
