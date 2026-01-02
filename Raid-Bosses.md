@@ -8,6 +8,7 @@
         "gender": "MALE",
         "ability": "drought",
         "nature": "modest",
+        "level": 100,                        // will only apply to the raid boss as of v0.5.2
         "moves": [
             "flareblitz",
             "slash",
@@ -55,6 +56,7 @@ As of v0.4.6, you can now set boss additions in order to edit or create variants
 <summary>How to create a boss addition</summary>
 <pre><code>data/cobblemonraiddens/raid/boss_additions/example.json
 {
+    "priority": 0,                          // higher value priority will be applied first
     "include": [],                          // a list of raid bosses to apply the additions. Leave blank to apply to all
     "exclude": [                            // a list of raid bosses to be excluded from the additions
         "cobblemonraiddens:charizard",
