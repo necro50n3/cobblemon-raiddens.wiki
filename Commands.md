@@ -1,4 +1,4 @@
-# Raid Den Commands
+# Raid Den Command
 Raid Dens can be generated using the ``/crd dens`` command, which has a lot options.
 
 ## Player vs Console Commands
@@ -19,6 +19,15 @@ Spawns the raid den with a random boss of a specified bucket. See [[ Raid Bucket
 Sets the cycle mode of the raid den. See [[Configuration | Configuration#Common Config]]. Specifying a bucket will always set the raid den to bucket mode.
 ### Can Reset
 Sets whether the raid den can be reset.
+
+# Spawn Boss Command
+Raid bosses can be spawned outside of their den using the ``/crd spawnboss`` command.
+### No AI
+Sets whether the raid boss will spawn with AI or not.
+### Is Invulnerable
+Sets whether the raid boss is invulnerable to damage. Raid bosses will not drop rewards if they are killed this way.
+### Is Persistent
+Sets whether the raid boss will despawn if no players are nearby.
 
 # Admin Commands
 ## Reset Clears
