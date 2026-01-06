@@ -2,11 +2,11 @@
 When creating a raid boss, you can define scripts, which are actions that the raid boss will do at a certain point in the battle, making the boss fight even harder.
 
 ## Adding Scripts
-Scripts are defined using a map which defines the trigger and then the action
+Scripts are defined using a map which defines the trigger and then an action or list of actions.
 ```
 {
   "trigger1": "ACTION1",
-  "trigger2": "ACTION2"
+  "trigger2": ["ACTION2", "ACTION3"]
 }
 ```
 
