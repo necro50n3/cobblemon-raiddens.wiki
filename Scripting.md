@@ -11,9 +11,11 @@ Scripts are defined using a map which defines the trigger and then the action
 ```
 
 ## Triggers
-There are currently two triggers
-- "turn:X": The action is triggered after turn X.
+Scripts can be triggered with the following keys:
+- "turn:X": The action is triggered on turn X.
 - "hp:0.X": The action is triggered when the boss reaches X0% HP.
+- "after:X": The action is triggered once after X seconds.
+- "repeat:X": The action is triggered every X seconds.
 
 ## Actions
 - RESET_BOSS: Resets any stat **drops** from the raid boss.
@@ -29,3 +31,5 @@ There are currently two triggers
 - USE_MOVE_M_X: Forces the raid boss to use a specific move.
   - M: The specific move as one word, i.e. "SWORDSDANCE".
   - X: The target of the move. Set as 1 for the player or 2 for the raid boss itself.
+- SHIELD_UP: Gives the boss a special shield which increases its Def and SpD by 50% and makes it immune to status effects.
+- SHIELD_DOWN: Breaks the boss's shield.
