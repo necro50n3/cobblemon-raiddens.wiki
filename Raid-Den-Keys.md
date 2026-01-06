@@ -6,7 +6,7 @@ You can assign a specific item as a key by giving it the component `cobblemonrai
 
 ## Item Tags
 <details closed>
-<summary>You can assign ALL of a type of item to act as a key by creating a data pack to add them to the `cobblemonraiddens:raid_den_key` item tag.</summary>
+<summary>You can assign ALL of a type of item to act as a key by creating a data pack to add them to the <pre><code>cobblemonraiddens:raid_den_key</pre></code> item tag.</summary>
 <pre><code>data/cobblemonraiddens/tags/item/raid_den_key.json
 {
   "replace": false,
