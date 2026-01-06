@@ -96,6 +96,14 @@ This will improve performance but in large servers may result in a lot of dimens
 <pre><code>Whether raid crystals can be broken. If a player is already in a raid the raid crystal will not be breakable.</code></pre>
 </details>
 
+<details closed>
+<summary>reward_distribution</summary>
+<pre><code>The reward distribution method for the reward Pokemon when a raid is defeated.
+- RANDOM: Randomly selects players when participants exceeds max catches.
+- DAMAGE: Distributes based on player damage when participants exceeds max catches.
+- SURVIVOR: Distributes to survivors only. If survivors exceeds max catches then they are randomly selected.</code></pre>
+</details>
+
 ## Tier Config
 Each tier has its own config to configure various settings.
 
@@ -183,4 +191,9 @@ If there are more players than max catches, the players will be randomly rolled 
 <details closed>
 <summary>raid_ai</summary>
 <pre><code>The battle AI used by the raid boss (RANDOM/STRONG/RCT). RCT requires RCT API.</code></pre>
+</details>
+
+<details closed>
+<summary>marks</summary>
+<pre><code>The list of marks to give to reward Pokemon.</code></pre>
 </details>
