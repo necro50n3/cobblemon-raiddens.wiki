@@ -85,7 +85,7 @@ The shiny status is cached so players will not be able to reset the raid to rero
 </details>
 
 <details closed>
-<summary>cache_dimensions</summary>
+<summary>[Pre-v0.6.0] cache_dimensions</summary>
 <pre><code>Caches raid dimensions instead of deleting them after a raid battle.
 Dimensions will be removed when the corresponding player logs off instead, or when the server shuts down.
 This will improve performance but in large servers may result in a lot of dimensions being generated.</code></pre>
@@ -102,6 +102,11 @@ This will improve performance but in large servers may result in a lot of dimens
 - RANDOM: Randomly selects players when participants exceeds max catches.
 - DAMAGE: Distributes based on player damage when participants exceeds max catches.
 - SURVIVOR: Distributes to survivors only. If survivors exceeds max catches then they are randomly selected.</code></pre>
+</details>
+
+<details closed>
+<summary>max_players_for_support</summary>
+<pre><code>The maximum number of players in a raid that synchronised battles is supported. Increasing this number may cause raids with a large number of players to be extremely unbalanced.</code></pre>
 </details>
 
 ## Tier Config
