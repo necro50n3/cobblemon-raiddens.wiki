@@ -13,4 +13,5 @@
   - [[ Scripting ]]
   - [[ Loot & Loot Tables ]]
   - [[ Custom Events ]]
+  - [[ Showdown Events ]]
   - [[ Custom Raid Den Structures ]]
