@@ -202,3 +202,30 @@ If there are more players than max catches, the players will be randomly rolled 
 <summary>marks</summary>
 <pre><code>The list of marks to give to reward Pokemon.</code></pre>
 </details>
+
+## Conditions Config
+Defines what battle conditions are synced between raid battles. This is mostly only for adding custom moves and effects not in base Cobblemon.
+<details closed>
+<summary>primal_weather</summary>
+<pre><code>List of primal weather.</code></pre>
+</details>
+
+<details closed>
+<summary>screens</summary>
+<pre><code>List of screens.</code></pre>
+</details>
+
+<details closed>
+<summary>tailwind</summary>
+<pre><code>List of tailwind effects.</code></pre>
+</details>
+
+<details closed>
+<summary>hazards</summary>
+<pre><code>List of hazards. According to Cobblemon, only spikes, stealth rocks and sticky web are considered hazards by their engine interpreter.</code></pre>
+</details>
+
+<details closed>
+<summary>terrain</summary>
+<pre><code>List of terrains.</code></pre>
+</details>
