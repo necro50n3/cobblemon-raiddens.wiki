@@ -15,4 +15,4 @@ This block only spawns in the raid dimension as a way to bridge the connection b
 
 **PLEASE DO NOT DESTROY THIS BLOCK.**
 
-Destroying the raid home crystal may have unintended side effects.
+Destroying the raid home crystal in versions pre-v0.6.0 may have unintended side effects. From v0.6.0 and onwards, placing a new raid home crystal will solve the issue.
