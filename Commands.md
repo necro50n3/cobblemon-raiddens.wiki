@@ -1,5 +1,7 @@
 # Raid Den Command
-Raid Dens can be generated using the ``/crd dens`` command, which has a lot options.
+`Requires OP Level 2 or "cobblemonraiddens.command.dens" Permission`
+
+Raid Dens can be generated using the ``/crd dens`` command, which has multiple options.
 
 ## Player vs Console Commands
 When a player uses the command it will automatically default to the dimension they are currently in with ``/crd dens <position>``.
@@ -21,6 +23,8 @@ Sets the cycle mode of the raid den. See [[Configuration | Configuration#Common 
 Sets whether the raid den can be reset.
 
 # Spawn Boss Command
+`Requires OP Level 2 or "cobblemonraiddens.command.spawnboss" Permission`
+
 Raid bosses can be spawned outside of their den using the ``/crd spawnboss`` command.
 ### No AI
 Sets whether the raid boss will spawn with AI or not.
@@ -31,6 +35,8 @@ Sets whether the raid boss will despawn if no players are nearby.
 
 # Admin Commands
 ## Reset Clears
+`Requires OP Level 2 or "cobblemonraiddens.command.resetclears" Permission`
+
 You can reset the raid clears for either a player, a certain raid den, or a player for a specific raid den. The dimension parameter is only required on server consoles, and will default to the command user's dimension.
 - ``/crd resetclears <player>``
 - ``/crd resetclears <position> <dimension>``
@@ -40,4 +46,9 @@ Use ``/crd remove <dimension>`` to remove any hanging dimension that weren't pro
 
 # Debug/Other Commands
 ## Refresh
-If you are stuck and unable to enter raids for any reason, you can use ``/crd refresh`` to refresh. Admins can use ``/crd refresh <player>`` to target a specific player.
+If you are stuck and unable to enter raids for any reason, you can use ``/crd refresh`` to refresh.
+
+## Refresh Other
+`Requires OP Level 2 or "cobblemonraiddens.command.refreshother" Permission`
+
+Admins can use ``/crd refresh <player>`` to target a specific player.
