@@ -16,9 +16,9 @@
             "airslash"
         ]
     },
-    "boss": {                                // properties that will only be applied to the raid boss. Uses same format as "pokemon".
-        "min_perfect_ivs": 6,                // "species" is not required here.
-        "level": 100,                        // Overlapping fields will be overridden by the "boss" field.
+    "boss": {                                // properties that will only be applied to the raid boss. Uses same format as "pokemon"
+        "min_perfect_ivs": 6,                // "species" is not required here
+        "level": 100,                        // Overlapping fields will be overridden by the "boss" field
         "evs": {
             "atk": 252,
             "spe": 252,
@@ -44,7 +44,7 @@
         "#cobblemonraiddens:default"         // prefix with # to reference structure pools rather than specific structures
     ],
     "key": "minecraft:diamond",              // unique key requirements for the raid boss. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>
-    "max_players": 4,                        // fields that overlap with the <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Configuration#tier-config" target="_blank">Tier Config</a></span> will take priority if present.
+    "max_players": 4,                        // fields that overlap with the <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Configuration#tier-config" target="_blank">Tier Config</a></span> will take priority if present
     "max_clears": 3,
     "ha_rate: 0.2,
     "max_cheers": 3,
@@ -57,7 +57,7 @@
     "script": {                              // custom boss battle events. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Scripting" target="_blank">Scripting</a></span>
         "turn:3": "RESET_BOSS"
     },
-    "raid_ai": "RANDOM"                      // sets the battle AI for the raid boss (RANDOM/STRONG/RCT). RCT requires RCT API.
+    "raid_ai": "RANDOM"                      // sets the battle AI for the raid boss (RANDOM/STRONG/RCT). RCT requires RCT API
     "marks": []                              // list of marks which the reward Pokemon will have
 }
 </code></pre>
