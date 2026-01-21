@@ -8,6 +8,7 @@
   - [[ Commands ]]
 - **Customisation**
   - [[ Raid Bosses [Pre-0.7.0] ]]
+  - [[ Raid Bosses [0.7.0] ]]
   - [[ Raid Den Keys ]]
   - [[ Raid Buckets ]]
   - [[ Scripting ]]
