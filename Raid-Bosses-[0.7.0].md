@@ -8,7 +8,7 @@
         "gender": "MALE",
         "ability": "drought",
         "nature": "modest",
-        "level": 100,                        // will only apply to the raid boss as of v0.5.2
+        "level": 50,
         "moves": [
             "flareblitz",
             "slash",
@@ -16,32 +16,49 @@
             "airslash"
         ]
     },
+    "boss": {                                // properties that will only be applied to the raid boss. Uses same format as "pokemon".
+        "min_perfect_ivs": 6,                // "species" is not required here.
+        "level": 100,                        // Overlapping fields will be overridden by the "boss" field.
+        "evs": {
+            "atk": 252,
+            "spe": 252,
+            "spd": 4
+        },
+        "held_item": "cobblemon:life_orb",
+        "aspects": [],
+        "form": "",
+        "custom_properties": {
+            {
+                "name": "mega_evolution",    // non-x/y mega evolutions and regular dynamaxes do not need to be defined here
+                "value": "mega_y"            // this should be the same "name=value" as when spawning a Pokemon with commands
+            }
+        }
+    },
     "raid_tier": "TIER_FIVE",                // required
     "raid_type": "ROCK",                     // required. If the feature is set to TERA this also assigns the tera type
     "raid_feature": "MEGA",                  // whether a gimmick is present. Valid values are DEFAULT, TERA, DYNAMAX, MEGA
-    "raid_form": [                           // any raid boss-specific forms. The reward Pokemon will NOT have this form
-        {
-            "name": "mega_evolution",        // non-x/y mega evolutions and regular dynamaxes do not need to be defined here
-            "value": "mega_y"                // this should be the same "name=value" as when spawning a Pokemon with commands
-        }
-    ],
-    "base_form": [],                         // same as raid_form except this will also apply to the reward Pokemon
     "loot_table": "modid:charizard",         // sets the raid boss's custom loot table (must be defined)
     "weight": 20.0,                          // default of 20.0
-    "is_catchable": true,                    // (0.2.3 - 0.3.6) Whether the raid boss can be caught after being defeated
-    "max_catches": -1,                       // (0.3.7+) How many players are able to catch the raid boss after defeating it. Randomly rolled
-    "health_multi": 0,                       // overrides the default health multiplier for this raid boss if the value is more than 0
-    "shiny_rate": -1,                        // overrides the default raid shiny rate if the value is more than or equal to 0
-    "script": {                              // custom boss battle events.
-        "turn:3": "RESET_BOSS"
-    },
     "den": [                                 // the pool of raid den structures that can spawn with this raid boss
         "cobblemonraiddens:raid_den/basic",  // any specific raid den structure. note that all raid dens must be in the raid_den subfolder
         "#cobblemonraiddens:default"         // prefix with # to reference structure pools rather than specific structures
     ],
     "key": "minecraft:diamond",              // unique key requirements for the raid boss. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>
-    "currency": 100000,                      // overrides the default currency reward if the value is more than or equal to 0. Requires CobbleDollars
+    "max_players": 4,                        // fields that overlap with the <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Configuration#tier-config" target="_blank">Tier Config</a></span> will take priority if present.
+    "max_clears": 3,
+    "ha_rate: 0.2,
+    "max_cheers": 3,
+    "raid_party_size": 1,
+    "health_multi": 0,
+    "multiplayer_health_multi": 1.0,
+    "shiny_rate": -1,
+    "currency": 100000,
+    "max_catches": -1,
+    "script": {                              // custom boss battle events. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Scripting" target="_blank">Scripting</a></span>
+        "turn:3": "RESET_BOSS"
+    },
     "raid_ai": "RANDOM"                      // sets the battle AI for the raid boss (RANDOM/STRONG/RCT). RCT requires RCT API.
+    "marks": []                              // list of marks which the reward Pokemon will have
 }
 </code></pre>
 For more details on scripting, see [[ Scripting ]].
@@ -72,4 +89,4 @@ As of v0.4.6, you can now set boss additions in order to edit or create variants
 </code></pre>
 </details>
 
-If you do not want variants to be created from a raid boss (i.e. mega evolution raid bosses), you can add them to the `cobblemonraiddens:additions_blacklist` boss tag. This will not prevent edits from boss additions, only variants.
+If you do not want variants to be created from a raid boss (i.e. mega evolution raid bosses), you can add them to the `cobblemonraiddens:additions_blacklist` boss tag. This will not prevent edits from boss additions, only the creation of variants.
