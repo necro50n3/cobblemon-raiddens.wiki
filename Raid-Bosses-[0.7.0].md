@@ -68,7 +68,7 @@ For more details on custom raid den structures, see [[ Custom Raid Den Structure
 </details>
 
 # Boss Additions
-You can set boss additions in order to edit existing or create variants of raid bosses. Variants created by boss additions are **final** cannot be edited by other boss additions.
+You can set boss additions in order to edit existing or create variants of raid bosses. Variants of other variants will not be created unless specifically targeted in `include`.
 <details open>
 <summary>How to create a boss addition</summary>
 <pre><code>data/cobblemonraiddens/raid/boss_additions/example.json
