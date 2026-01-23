@@ -212,7 +212,7 @@ Defines what battle conditions are synced between raid battles. This is mostly o
 
 <details closed>
 <summary>screens</summary>
-<pre><code>List of screens.</code></pre>
+<pre><code>List of screens. If the screen name is more than one word, only the last word is read.</code></pre>
 </details>
 
 <details closed>
