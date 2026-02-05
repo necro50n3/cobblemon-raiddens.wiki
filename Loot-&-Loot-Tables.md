@@ -50,7 +50,7 @@ By default, mega raids do not have extra loot, while dynamax and tera raids are 
 </details>
 
 ## Boss-Specific Loot Tables
-When [[ creating a raid boss | Raid Bosses#Defining a Raid Boss ]], you have the option to set a specific loot table for the boss which is added onto the tier and feature loot tables. The naming convention and location is up to you, but the official addons for Mega, Legendary and Mythicals have it at "cobblemonraiddens:raid/boss/name".
+When [[ creating a raid boss | Raid Bosses [0.7.0]#Defining a Raid Boss ]], you have the option to set a specific loot table for the boss which is added onto the tier and feature loot tables. The naming convention and location is up to you, but the official addons for Mega, Legendary and Mythicals have it at "cobblemonraiddens:raid/boss/name".
 
 # Loot Tables
 <details closed>
