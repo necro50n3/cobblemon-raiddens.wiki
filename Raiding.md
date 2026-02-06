@@ -18,7 +18,7 @@ Cheers are special items that can drop from Tier 3+ raids. Each cheer has its ow
 Each player can only use a configurable amount of cheers per raid battle.
 
 # Rewards
-When the raid boss is defeated, players will have the option to catch the raid boss, or pass. Raid bosses also have an [[ option | Raid Bosses#Defining a Raid Boss ]] to not be catchable, meaning players will be forced to pass.
+When the raid boss is defeated, players will have the option to catch the raid boss, or pass. Raid bosses also have an [[ option | Raid Bosses [0.7.0]#Defining a Raid Boss ]] to not be catchable, meaning players will be forced to pass.
 
 When catching the raid boss, the player will need to be holding the Pokeball.
 
