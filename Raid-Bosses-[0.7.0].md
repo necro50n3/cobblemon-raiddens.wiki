@@ -57,8 +57,10 @@
     "script": {                              // custom boss battle events. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Scripting" target="_blank">Scripting</a></span>
         "turn:3": "RESET_BOSS"
     },
-    "raid_ai": "RANDOM"                      // sets the battle AI for the raid boss (RANDOM/STRONG/RCT). RCT requires RCT API
-    "marks": []                              // list of marks which the reward Pokemon will have
+    "raid_ai": "RANDOM",                     // sets the battle AI for the raid boss (RANDOM/STRONG/RCT). RCT requires RCT API
+    "marks": [],                             // list of marks which the reward Pokemon will have
+    "lives": 1,
+    "energy": 25
 }
 </code></pre>
 For more details on scripting, see [[ Scripting ]].
