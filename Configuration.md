@@ -109,6 +109,11 @@ This will improve performance but in large servers may result in a lot of dimens
 <pre><code>The maximum number of players in a raid that synchronised battles is supported. Increasing this number may cause raids with a large number of players to be extremely unbalanced.</code></pre>
 </details>
 
+<details closed>
+<summary>required_energy</summary>
+<pre><code>The amount of energy needed for a Raid Shard to be able to be converted to a Raid Den Crystal.</code></pre>
+</details>
+
 ## Tier Config
 Each tier has its own config to configure various settings.
 
@@ -201,6 +206,16 @@ If there are more players than max catches, the players will be randomly rolled 
 <details closed>
 <summary>marks</summary>
 <pre><code>The list of marks to give to reward Pokemon.</code></pre>
+</details>
+
+<details closed>
+<summary>lives</summary>
+<pre><code>The number of lives a player has before failing a raid.</code></pre>
+</details>
+
+<details closed>
+<summary>energy</summary>
+<pre><code>The amount of energy given by a raid to a Raid Shard.</code></pre>
 </details>
 
 ## Conditions Config
