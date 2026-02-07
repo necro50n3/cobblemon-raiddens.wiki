@@ -73,3 +73,12 @@ ServerPlayer player
 ItemStack pouch
 List<ItemStack> rewards
 ```
+
+## Use Raid Shard Event
+A cancellable event that is fired before a player uses a Raid Shard to convert it to a Raid Den Crystal.
+
+Parameters:
+```
+ServerPlayer player
+ItemStack raidShard
+```
