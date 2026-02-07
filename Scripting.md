@@ -33,3 +33,5 @@ Scripts can be triggered with the following keys:
   - X: The target of the move. Set as 1 for the player or 2 for the raid boss itself.
 - SHIELD_UP: Gives the boss a special shield which increases its Def and SpD by 50% and makes it immune to status effects.
 - SHIELD_DOWN: Breaks the boss's shield.
+- TIMER_X: Sets a raid timer that will fail the raid when it reaches zero.
+  - X: The time (in seconds) the timer should last for.
