@@ -37,7 +37,7 @@
     "raid_tier": "TIER_FIVE",                // required
     "raid_type": "ROCK",                     // required. If the feature is set to TERA this also assigns the tera type
     "raid_feature": "MEGA",                  // whether a gimmick is present. Valid values are DEFAULT, TERA, DYNAMAX, MEGA
-    "loot_table": "modid:charizard",         // sets the raid boss's custom loot table. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Loot-&-Loot-Tables#boss-specific-loot-tables" 
+    "loot_table": "modid:charizard",         // sets the raid boss's custom loot table. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Loot-&-Loot-Tables#boss-specific-loot-tables" target="_blank">Boss-Specific Loot Tables</a></span>
     "weight": 20.0,                          // default of 20.0
     "den": [                                 // the pool of raid den structures that can spawn with this raid boss
         "cobblemonraiddens:raid_den/basic",  // any specific raid den structure. note that all raid dens must be in the raid_den subfolder
