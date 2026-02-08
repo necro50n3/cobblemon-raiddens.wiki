@@ -18,7 +18,7 @@ You can assign a specific item as a key by giving it the component `cobblemonrai
 </details>
 
 # Unique Keys
-You can alternatively set a unique key for individual raid bosses (a good example would be the items from Myths and Legends). See [[ Raid Bosses ]].
+You can alternatively set a unique key for individual raid bosses (a good example would be the items from Myths and Legends). See [[ Raid Bosses [0.7.0] ]].
 
 In addition, you can set whether only the host requires the unique key or all participants do in the [[ config | Configuration ]]. Note that this will bypass all Raid Den Key requirements from above if they were set.
 
