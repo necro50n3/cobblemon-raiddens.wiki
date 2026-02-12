@@ -36,6 +36,56 @@ In addition, you can also define whether this loot table will replace the raid p
 </code></pre>
 </details>
 
+# Loot Functions
+There are three custom loot functions you can use for specific items.
+## Gem Function
+<details closed>
+<summary>Gem Function Format</summary>
+<pre><code>{
+  "type": "minecraft:item",
+  "functions": [
+    {
+      "function": "cobblemonraiddens:gem_type_function"
+    }
+  ],
+  "name": "minecraft:air"
+}
+</code></pre>
+</details>
+The gem function will return one of the corresponding type gem for the raid type, or a random gem type for stellar raids.
+
+## Tera Shard Function
+<details closed>
+<summary>Tera Shard Function Format</summary>
+<pre><code>{
+  "type": "minecraft:item",
+  "functions": [
+    {
+      "function": "cobblemonraiddens:tera_shards_function"
+    }
+  ],
+  "name": "minecraft:air"
+}
+</code></pre>
+</details>
+The tera shard function will return one of the corresponding type tera shard for the raid type. If Mega Showdown is not installed this will not give any items.
+
+## Max Mushroom Function
+<details closed>
+<summary>Max Mushroom Function Format</summary>
+<pre><code>{
+  "type": "minecraft:item",
+  "functions": [
+    {
+      "function": "cobblemonraiddens:max_mushrooms_function"
+    }
+  ],
+  "name": "minecraft:air"
+}
+</code></pre>
+</details>
+The max mushroom function is functionally identical to a max mushroom if Mega Showdown is installed. However, if MSD is not installed this will just not give any items instead of breaking the entire loot table.
+
 # Raid Pouch Loot Condition
 When defining loot tables, you can include the `cobblemonraiddens:raid_pouch_condition` loot condition to the loot pool or loot entry for extra customisation or fine tuning to the raid's feature, tier or type.
 
