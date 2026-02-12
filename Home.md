@@ -13,6 +13,7 @@ Welcome to the Cobblemon Raid Dens Wiki!
   - [[ Raid Den Keys ]]
   - [[ Raid Buckets ]]
   - [[ Scripting ]]
+  - [[ Loot & Loot Tables [Pre‐0.7.4] ]]
   - [[ Loot & Loot Tables ]]
   - [[ Custom Events ]]
   - [[ Showdown Events ]]
