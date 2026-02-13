@@ -4,7 +4,7 @@ Adding a new raid den structure involves a little bit more than just "create and
 You do not need to add the raid crystal as that will be added in during generation (see Offset). You can choose to add a Power Spot if you would like players to be able to Dynamax during their battle.
 
 Some extra tips when creating a new structure:
-- The size limit of a raid den is 124 blocks from the offset/origin point in x and z, and 64 blocks in y.
+- The size limit of a raid den is 128 blocks from the offset/origin point in x and z, and 64 blocks in y.
 - Make use of light blocks to ensure the area is properly lit up so players can see.
 - Make use of barrier blocks in structures with open spaces so players don't go to areas they aren't supposed to.
 - Players cannot break or place blocks while inside a raid den, so you can be very liberal in your block palette.
