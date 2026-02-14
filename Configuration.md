@@ -32,6 +32,10 @@ There are three config files for Raid Dens.
 <pre><code>Blacklists certain abilities from being used during raid battles.</code></pre>
 </details>
 <details closed>
+<summary>held_items</summary>
+<pre><code>Blacklists certain held items from being usable during raid battles.</code></pre>
+</details>
+<details closed>
 <summary>moves</summary>
 <pre><code>Blacklists certain moves from being used during raid battles which can be used to exploit the battle in your favour.
 This file should not be edited unless you need to add additional moves from other mods.</code></pre>
