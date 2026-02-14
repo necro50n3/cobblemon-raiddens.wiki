@@ -17,6 +17,8 @@ Specifies the specific raid boss that is spawned with the raid den.
 Spawns the raid den with a random boss of the specified tier.
 ### Bucket
 Spawns the raid den with a random boss of a specified bucket. See [[ Raid Buckets ]].
+### Random
+Spawns the raid den with a random boss. Functionally the same as just using `/crd dens ~ ~ ~` but being able to add a custom cycle mode and reset.
 ### Cycle Mode
 Sets the cycle mode of the raid den. See [[Configuration | Configuration#Common Config]]. Specifying a bucket will always set the raid den to bucket mode.
 ### Can Reset
@@ -41,8 +43,11 @@ You can reset the raid clears for either a player, a certain raid den, or a play
 - ``/crd resetclears <player>``
 - ``/crd resetclears <position> <dimension>``
 - ``/crd resetclears <player> <position> <dimension>``
-## Remove
-Use ``/crd remove <dimension>`` to remove any hanging dimension that weren't properly deleted during gameplay.
+
+## Force Clear
+`Requires OP Level 2 or "cobblemonraiddens.command.forceclear" Permission`
+
+Allows the command user (or a targeted player) to instantly clear the raid they are in. Primarily used for debugging and testing purposes.
 
 # Debug/Other Commands
 ## Refresh
