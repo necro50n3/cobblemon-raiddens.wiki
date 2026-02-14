@@ -38,4 +38,4 @@ Raid buckets are an advanced feature designed for server owners to allow more co
 </details>
 
 # Mechanics
-Buckets only work if the raid den is in BUCKET cycle mode, which can be assigned either on world gen with the [[ config | Configuration#Common Config]] or when spawned in with a [[ command | Commands#Raid Den Commands ]]. The during resets, the raid den will choose from the bucketed filter of eligible raid bosses, instead of the full list. If no raid boss can be found for the bucket, it will then randomly select a raid boss from the total available.
+Buckets only work if the raid den is in BUCKET cycle mode, which can be assigned either with the [[ config | Configuration#Common Config]] or when spawned in with a [[ command | Commands#Raid Den Commands ]]. The during resets, the raid den will choose from the bucketed filter of eligible raid bosses, instead of the full list. If no raid boss can be found for the bucket, it will then randomly select a raid boss from the total available.
