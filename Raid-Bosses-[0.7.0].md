@@ -44,6 +44,10 @@
         "#cobblemonraiddens:default"         // prefix with # to reference structure pools rather than specific structures
     ],
     "key": "minecraft:diamond",              // unique key requirements for the raid boss. See <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Keys" target="_blank">Raid Den Keys</a></span>
+    "boss_bar_text": {                       // follows minecraft text component formatting
+        "translate": "cobblemon.species.charizard.name",
+        "type": "translatable"
+    },
     "max_players": 4,                        // fields that overlap with the <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Configuration#tier-config" target="_blank">Tier Config</a></span> will take priority if present
     "max_clears": 3,
     "ha_rate: 0.2,
