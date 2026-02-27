@@ -27,12 +27,12 @@
         "held_item": "cobblemon:life_orb",
         "aspects": [],
         "form": "",
-        "custom_properties": {
+        "custom_properties": [
             {
                 "name": "mega_evolution",    // non-x/y mega evolutions and regular dynamaxes do not need to be defined here
                 "value": "mega_y"            // this should be the same "name=value" as when spawning a Pokemon with commands
             }
-        }
+        ]
     },
     "raid_tier": "TIER_FIVE",                // required
     "raid_type": "ROCK",                     // required. If the feature is set to TERA this also assigns the tera type
