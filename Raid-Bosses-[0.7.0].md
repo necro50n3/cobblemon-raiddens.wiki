@@ -48,6 +48,7 @@
         "translate": "cobblemon.species.charizard.name",
         "type": "translatable"
     },
+    "scale": 3.0,                            // set a specific scale for the raid boss, rather than rely on the scaling algorithm
     "max_players": 4,                        // fields that overlap with the <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Configuration#tier-config" target="_blank">Tier Config</a></span> will take priority if present
     "max_clears": 3,
     "ha_rate: 0.2,
