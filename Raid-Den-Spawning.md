@@ -1,44 +1,55 @@
-Raid Dens are spawned as a Placed Feature (like Trees, Bushes, etc.) and can be configured using a data pack. Raid Dens require sky access and at least one valid raid boss to be able to spawn.
-
 ## Modifying Spawns
-<details open>
-<summary>You can modify the spawn rate of raid dens by editing this file in a data pack.</summary>
-<pre><code>data/cobblemonraiddens/worldgen/placed_feature/raid_den_placed.json
+You can modify the spawn rate (defined as 1 in X chunks) of raid dens in the common config. Raid dens can only spawn in dimensions listed in this config.
+
+Note that only the three vanilla dimensions are supported by the base mod, and additional dimensions will require a datapack.
+```
+config/cobblemonraiddens/common.json5
 {
-  "feature": "cobblemonraiddens:raid_den",
-  "placement": [
+  "dimension_spawn_rate": {
+    "minecraft:overworld": 256,
+    "minecraft:the_nether": 128,
+    "minecraft:the_end": 256
+  }
+}
+```
+
+## Dimensions
+Raid den spawns are determined using the biome tag `#cobblemonraiddens:raid_spawnable` and `#cobblemonraiddens:raid_spawnable_ignore_sky`.
+
+All biomes in the custom dimension will need to be added to either biome tag, depending on whether sky access is desired.
+```
+data/cobblemonraiddens/tags/worldgen/biome/raid_spawnable.json
+{
+  "values": [
+    "#minecraft:is_overworld",
+    "#minecraft:is_end"
+  ]
+}
+
+data/cobblemonraiddens/tags/worldgen/biome/raid_spawnable_ignore_sky.json
+{
+  "values": [
+    "#minecraft:is_nether"
+  ]
+}
+```
+
+## Ignore Sky Spawning
+When adding additional dimensions/biomes to the `ignore_sky` spawner, you may also want to define a block tag to prevent raid dens from spawning on weird and undesired blocks.
+```
+data/cobblemonraiddens/tags/block/raid_spawnable_blacklist.json
+{
+  "values": [
+    "minecraft:glowstone",
+    "minecraft:shroomlight",
+    "#minecraft:wart_blocks",
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 256       // 1 in 256 chance of spawning
-    },
-    {
-      "type": "minecraft:in_square"
-    },
-    {
-      "type": "minecraft:heightmap",
-      "heightmap": "MOTION_BLOCKING"
-    },
-    {
-      "type": "minecraft:biome"
+      "id": "#cobblemon:nether_structure_blocks",
+      "required": false
     }
   ]
 }
-</code></pre>
-</details>
-
-## Dimensions
-<details open>
-<summary>Raid den spawns are determined using the biome tag #cobblemonraiddens:raid_spawnable.</summary>
-Due to the aforementioned spawning requirements, raid dens cannot spawn in the Nether or any custom dimension without sky access.
-<pre><code>data/cobblemonraiddens/tags/worldgen/biome/raid_spawnable.json
-{
-  "values": [
-    "#minecraft:is_overworld"          // Default is overworld only
-  ]
-}
-</code></pre>
-</details>
+```
 
 ## Configuration
 The default behaviour of raid dens can be configured in the common config. See [[Configuration | Configuration#Common Config]].
-Note that for cycle mode, only newly generated raid dens will reflect the changes made.
