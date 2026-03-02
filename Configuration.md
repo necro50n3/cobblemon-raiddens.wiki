@@ -5,21 +5,35 @@ There are three config files for Raid Dens.
 <summary>show_beam</summary>
 <pre><code>Allows you to toggle the beam displays for raids. Toggleable by tier.</code></pre>
 </details>
+
 <details closed>
 <summary>auto_accept_requests</summary>
 <pre><code>Automatically accept raid join requests sent to you.</code></pre>
 </details>
+
 <details closed>
 <summary>enable_raid_logs</summary>
 <pre><code>Show raid logs during raids.</code></pre>
 </details>
+
 <details closed>
 <summary>raid_status_x / raid_status_y</summary>
 <pre><code>Set the relative position of the raid status overlay.</code></pre>
 </details>
+
 <details closed>
 <summary>raid_popup_x / raid_popup_y</summary>
 <pre><code>Set the relative position of the raid popup overlay.</code></pre>
+</details>
+
+<details closed>
+<summary>show_particles</summary>
+<pre><code>Toggles the particles emitted by raid dens.</code></pre>
+</details>
+
+<details closed>
+<summary>show_legacy_beacon</summary>
+<pre><code>Toggle between the old beacon beam and light beams emitted by raid dens.</code></pre>
 </details>
 
 ## Blacklist Config
@@ -56,6 +70,13 @@ Affects all raid dens.
 <summary>dimension_tier_weights</summary>
 <pre><code>Weighted probability of each raid tier from Tier 1 to Tier 7 per dimension.
 If a dimension is not defined here it will default to the overworld weights, or the first one if there isn't one defined for the overworld.</code></pre>
+</details>
+
+<details closed>
+<summary>dimension_spawn_rate</summary>
+<pre><code>Refer to <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Raid-Den-Spawning" target="_blank">Raid Den Spawning</a></span>.
+The chance of a raid den spawning in a dimension, calculated as 1 in X.
+If a dimension is not defined here, raid dens will not spawn in that dimension.</code></pre>
 </details>
 
 <details closed>
@@ -218,8 +239,18 @@ If there are more players than max catches, the players will be randomly rolled 
 </details>
 
 <details closed>
+<summary>players_share_lives</summary>
+<pre><code>Whether all players share the same life pool in raids.</code></pre>
+</details>
+
+<details closed>
 <summary>energy</summary>
 <pre><code>The amount of energy given by a raid to a Raid Shard.</code></pre>
+</details>
+
+<details closed>
+<summary>required_damage</summary>
+<pre><code>The proportion of damage, as a decimal, a player must do to get any rewards from a raid.</code></pre>
 </details>
 
 ## Conditions Config
