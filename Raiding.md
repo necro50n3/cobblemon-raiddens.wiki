@@ -11,8 +11,8 @@ Pressing R at the raid boss will start a raid battle between the raid boss and t
 
 # Cheers
 Cheers are special items that can drop from Tier 3+ raids. Each cheer has its own unique effect that triggers for the ENTIRE party.
-- Attack Cheer: Increase all party member's Atk and Sp Atk by 1 stage
-- Defense Cheer: Increase all party member's Def and Sp Def by 1 stage
+- Attack Cheer: Increase all party member's Atk and Sp Atk by 50%
+- Defense Cheer: Increase all party member's Def and Sp Def by 50%
 - Heal Cheer: Heal all party members by 50% of their HP and cure all status conditions
 
 Each player can only use a configurable amount of cheers per raid battle.
