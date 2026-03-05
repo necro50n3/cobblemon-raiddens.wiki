@@ -22,7 +22,7 @@ Scripts can be triggered with the following keys:
 - RESET_PLAYER: Resets any stat **boosts** from players.
 - BOSS_STAT_X: Raises the raid boss's STAT by X stages. Only supports 1 or 2 stages.
   - STAT: ATK / DEF / SPA / SPD / SPE / ACC / EVA
-  - X: 1 / 2
+  - X: Any number between -6 and 6
 - PLAYER_STAT_X: Same as BOSS_STAT_X except it lowers the players' STAT by X stages.
 - SET_X: Sets the weather for 5 turns.
   - X: RAIN / SANDSTORM / SNOW / SUN
