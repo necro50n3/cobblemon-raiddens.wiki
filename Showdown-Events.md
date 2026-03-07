@@ -2,8 +2,10 @@
 Additional scripts and events can be defined by an addon mod. Events are triggered using Showdown's `>eval` trigger to send Javascript (not Typescript!) code as a string directly into the Showdown engine.
 
 ## Types of Events
-There are two types of event interfaces, depending on the purpose of the event.
-### ShowdownEvent Interface
+There are three types of event interfaces, depending on the purpose of the event.
+### RaidEvent
+The RaidEvent is used for events that modify the Raid Instance, without modifying the battle state of each individual battle, such as the boss's HP and timer.
+### ShowdownEvent
 The usage of the basic ShowdownEvent can be confusing. It is meant to be used for either single-use events, or silent update events.
 Single-use events, such as most scripts, are only triggered one time in a raid instance to update the battle state and emit silent synchronisation events to all other battles.
 Silent update events are used in response to a change in the raid battle state, and update each battle instance without notifying the Minecraft server.
@@ -13,7 +15,7 @@ Single-Use Event (Battle #1) ──> Cobblemon Interpreter (Server) ┼──> S
                                                                 └──> Silent Update Event (Battle #4)
 ```
 
-### BroadcastingShowdownEvent Interface
+### BroadcastingShowdownEvent
 Events which are broadcast to all battles immediately and do not expect corresponding Silent Update Events. Generally used for events which are not synchronised between battles, such as player stat changes.
 ```
 Broadcasting Event (Battle #1) ┐
