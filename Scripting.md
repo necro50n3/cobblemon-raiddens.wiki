@@ -16,6 +16,7 @@ Scripts can be triggered with the following keys:
 - "hp:0.X": The action is triggered when the boss reaches X0% HP.
 - "after:X": The action is triggered once after X seconds.
 - "repeat:X": The action is triggered every X seconds.
+- "faint:X": The action is triggered when a player faints, up to X times (or set to -1 for no limit).
 
 ## Actions
 - RESET_BOSS: Resets any stat **drops** from the raid boss.
@@ -35,3 +36,7 @@ Scripts can be triggered with the following keys:
 - SHIELD_DOWN: Breaks the boss's shield.
 - TIMER_X: Sets a raid timer that will fail the raid when it reaches zero.
   - X: The time (in seconds) the timer should last for.
+- REDUCE_TIMER_0.X: Reduce the raid timer.
+  - X: The proportion of the max timer to reduce by.
+- HEAL_0.X: Heal the raid boss.
+  - X: The proportion of the raid boss's max hp to be healed.
