@@ -18,3 +18,4 @@
   - [[ Custom Events ]]
   - [[ Showdown Events ]]
   - [[ Custom Raid Den Structures ]]
+  - [[ Catch Rates ]]
