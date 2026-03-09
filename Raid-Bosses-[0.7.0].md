@@ -66,7 +66,8 @@
     "raid_ai": "RANDOM",                     // sets the battle AI for the raid boss (RANDOM/STRONG/RCT). RCT requires RCT API
     "marks": [],                             // list of marks which the reward Pokemon will have
     "lives": 1,
-    "energy": 25
+    "energy": 25,
+    "catch_rate": 1.0
 }
 </code></pre>
 For more details on scripting, see [[ Scripting ]].
