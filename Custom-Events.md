@@ -82,3 +82,13 @@ Parameters:
 ServerPlayer player
 ItemStack raidShard
 ```
+
+## Modify Catch Rate Event
+A non-cancellable event that is fired when the catch rate is rolled for a player.
+
+Parameters:
+```
+ServerPlayer player
+Pokemon reward
+float catchRate
+```
