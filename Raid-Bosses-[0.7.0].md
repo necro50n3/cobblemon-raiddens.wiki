@@ -67,6 +67,7 @@
     "marks": [],                             // list of marks which the reward Pokemon will have
     "lives": 1,
     "energy": 25,
+    "required_damage": 0.0,
     "catch_rate": 1.0
 }
 </code></pre>
