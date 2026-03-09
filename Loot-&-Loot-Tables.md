@@ -86,8 +86,12 @@ The tera shard function will return one of the corresponding type tera shard for
 </details>
 The max mushroom function is functionally identical to a max mushroom if Mega Showdown is installed. However, if MSD is not installed this will just not give any items instead of breaking the entire loot table.
 
-# Raid Pouch Loot Condition
+# Loot Conditions
+## Raid Pouch Loot Condition
 When defining loot tables, you can include the `cobblemonraiddens:raid_pouch_condition` loot condition to the loot pool or loot entry for extra customisation or fine tuning to the raid's feature, tier or type.
+
+## Bonus Loot Condition
+Raid pouches can also include additional rewards using the `cobblemonraiddens:bonus_loot_condition` loot condition, which will only apply if a player fails the catch roll of the raid boss. This is NOT applied when the player misses out due to losing the `max_catches` roll or failing to meet the damage threshold.
 
 ## Adding a Condition
 <details closed>
@@ -102,6 +106,10 @@ When defining loot tables, you can include the `cobblemonraiddens:raid_pouch_con
           "feature": "DYNAMAX",                                     // all fields are optional
           "tier": "TIER_FIVE",
           "type": "FIRE"
+        },
+        {
+          "condition": "cobblemonraiddens:bonus_loot_condition",
+          "apply": true
         }
       ],
       "entries": [
