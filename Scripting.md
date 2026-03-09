@@ -40,3 +40,6 @@ Scripts can be triggered with the following keys:
   - X: The proportion of the max timer to reduce by.
 - HEAL_0.X: Heal the raid boss.
   - X: The proportion of the raid boss's max hp to be healed.
+- CATCH_RATE_M_X: Modify the catch rate of the raid boss for a specific player.
+  - M: ADD / MULTIPLY
+  - X: Adds the percentage if M is ADD or multiplies if M is MULTIPLY
