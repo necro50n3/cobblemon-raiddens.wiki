@@ -19,3 +19,4 @@ Welcome to the Cobblemon Raid Dens Wiki!
   - [[ Custom Events ]]
   - [[ Showdown Events ]]
   - [[ Custom Raid Den Structures ]]
+  - [[ Catch Rates ]]
