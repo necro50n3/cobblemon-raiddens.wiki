@@ -7,6 +7,16 @@ There are three config files for Raid Dens.
 </details>
 
 <details closed>
+<summary>show_particles</summary>
+<pre><code>Toggles the particles emitted by raid dens.</code></pre>
+</details>
+
+<details closed>
+<summary>show_legacy_beacon</summary>
+<pre><code>Toggle between the old beacon beam and light beams emitted by raid dens.</code></pre>
+</details>
+
+<details closed>
 <summary>auto_accept_requests</summary>
 <pre><code>Automatically accept raid join requests sent to you.</code></pre>
 </details>
@@ -17,6 +27,11 @@ There are three config files for Raid Dens.
 </details>
 
 <details closed>
+<summary>enable_health_bars</summary>
+<pre><code>Show health bars above Pokemon during raids.</code></pre>
+</details>
+
+<details closed>
 <summary>raid_status_x / raid_status_y</summary>
 <pre><code>Set the relative position of the raid status overlay.</code></pre>
 </details>
@@ -24,16 +39,6 @@ There are three config files for Raid Dens.
 <details closed>
 <summary>raid_popup_x / raid_popup_y</summary>
 <pre><code>Set the relative position of the raid popup overlay.</code></pre>
-</details>
-
-<details closed>
-<summary>show_particles</summary>
-<pre><code>Toggles the particles emitted by raid dens.</code></pre>
-</details>
-
-<details closed>
-<summary>show_legacy_beacon</summary>
-<pre><code>Toggle between the old beacon beam and light beams emitted by raid dens.</code></pre>
 </details>
 
 ## Blacklist Config
@@ -107,13 +112,6 @@ Changing this config will only apply the change to newly generated raid dens.
 <pre><code>Whether the reward Pokemon attributes (IVs/Shiny/etc.) are synced between all players.
 Shiny raid bosses will appear shiny in the world if this is enabled.
 The shiny status is cached so players will not be able to reset the raid to reroll for shinies.</code></pre>
-</details>
-
-<details closed>
-<summary>[Pre-v0.6.0] cache_dimensions</summary>
-<pre><code>Caches raid dimensions instead of deleting them after a raid battle.
-Dimensions will be removed when the corresponding player logs off instead, or when the server shuts down.
-This will improve performance but in large servers may result in a lot of dimensions being generated.</code></pre>
 </details>
 
 <details closed>
@@ -251,6 +249,11 @@ If there are more players than max catches, the players will be randomly rolled 
 <details closed>
 <summary>required_damage</summary>
 <pre><code>The proportion of damage, as a decimal, a player must do to get any rewards from a raid.</code></pre>
+</details>
+
+<details closed>
+<summary>catch_rate</summary>
+<pre><code>The base catch rate of the raid boss as a decimal.</code></pre>
 </details>
 
 ## Conditions Config
