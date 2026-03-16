@@ -1,7 +1,7 @@
 ## Modifying Spawns
 You can modify the spawn rate (defined as 1 in X chunks) of raid dens in the common config. Raid dens can only spawn in dimensions listed in this config.
 
-Note that only the three vanilla dimensions are supported by the base mod, and additional dimensions will require a datapack.
+Note that only some dimensions are supported by the base mod, and additional dimensions will require a datapack.
 ```
 config/cobblemonraiddens/common.json5
 {
