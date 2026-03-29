@@ -17,6 +17,9 @@ Scripts can be triggered with the following keys:
 - "after:X": The action is triggered once after X seconds.
 - "repeat:X": The action is triggered every X seconds.
 - "faint:X": The action is triggered when a player faints, up to X times (or set to -1 for no limit).
+- "damage:0.X": The action is triggered when a player has dealt X0% HP in total to the raid boss, once per player.
+- "join:X": The action is triggered once after X players have joined the raid battle.
+- "join_repeat:X": The action is triggered after X players have joined the raid battle and for every player after that.
 
 ## Legacy Action Format
 The old format for actions is still supported for actions prior to v0.10.0. Refer to [[ Scripting [Pre-0.10.0] ]].
