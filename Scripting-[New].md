@@ -186,7 +186,7 @@ The old format for actions is still supported for actions prior to v0.10.0. Refe
 <summary>play_sound</summary>
 <pre><code>{
     "type": "play_sound",
-    "sound": "cobblemon:battle.pvw.default"
+    "sound": "cobblemon:battle.pvw.default",
     "is_music": true                                 // whether the sound is music and should replace the current battle music, or a regular sound effect
 }
 </code></pre>
