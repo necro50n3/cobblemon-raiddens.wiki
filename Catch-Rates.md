@@ -1,5 +1,5 @@
 # Catch Rates
-By default, all raid bosses have a 100% catch rate, however this can be changed in [[ the config | Configuration ]] or [[ per-raid boss | Raid Bosses [0.7.0] ]].
+By default, all raid bosses have a 100% catch rate, however this can be changed in [[ the config | Configuration ]] or [[ per-raid boss | Raid Bosses ]].
 
 If you are planning on setting a lower catch rate, I recommend seeing below some additional things you can do to either make it more exciting or appropriately compensate players who fail the catch roll.
 
