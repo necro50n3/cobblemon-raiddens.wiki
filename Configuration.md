@@ -122,9 +122,9 @@ The shiny status is cached so players will not be able to reset the raid to rero
 <details closed>
 <summary>reward_distribution</summary>
 <pre><code>The reward distribution method for the reward Pokemon when a raid is defeated.
-- RANDOM: Randomly selects players when participants exceeds max catches.
-- DAMAGE: Distributes based on player damage when participants exceeds max catches.
-- SURVIVOR: Distributes to survivors only. If survivors exceeds max catches then they are randomly selected.</code></pre>
+- random: Randomly selects players when participants exceeds max catches.
+- damage: Distributes based on player damage when participants exceeds max catches.
+- survivor: Distributes to survivors only. If survivors exceeds max catches then they are randomly selected.</code></pre>
 </details>
 
 <details closed>
@@ -223,7 +223,7 @@ If there are more players than max catches, the players will be randomly rolled 
 
 <details closed>
 <summary>raid_ai</summary>
-<pre><code>The battle AI used by the raid boss (RANDOM/STRONG/RCT). RCT requires RCT API.</code></pre>
+<pre><code>The battle AI used by the raid boss (random/strong/rct). "rct" requires RCT API.</code></pre>
 </details>
 
 <details closed>
