@@ -8,7 +8,7 @@ Welcome to the Cobblemon Raid Dens Wiki!
   - [[ Configuration ]]
   - [[ Commands ]]
 - **Customisation**
-  - [[ Raid Bosses [0.7.0] ]]
+  - [[ Raid Bosses ]]
   - [[ Raid Den Keys ]]
   - [[ Raid Buckets ]]
   - [[ Scripting ]]
