@@ -32,7 +32,8 @@
                 "name": "mega_evolution",    // non-x/y mega evolutions and regular dynamaxes do not need to be defined here
                 "value": "mega_y"            // this should be the same "name=value" as when spawning a Pokemon with commands
             }
-        ]
+        ],
+        "gmax": false
     },
     "raid_tier": "TIER_FIVE",                // required
     "raid_type": "ROCK",                     // required. If the feature is set to TERA this also assigns the tera type
@@ -50,6 +51,7 @@
     },
     "scale": 3.0,                            // set a specific scale for the raid boss, rather than rely on the scaling algorithm
     "force_dynamax": false,                  // forces the raid boss into a permanent dynamax form (i.e. uses max moves)
+    "music": "cobblemon:battle.pvw.default", // replaces the default raid music with a custom sound event
     "max_players": 4,                        // fields that overlap with the <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Configuration#tier-config" target="_blank">Tier Config</a></span> will take priority if present
     "max_clears": 3,
     "ha_rate: 0.2,
