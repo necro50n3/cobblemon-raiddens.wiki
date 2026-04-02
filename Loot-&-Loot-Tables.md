@@ -4,7 +4,7 @@ Loot from raids can be broken up into 2 loot tables.
 Each tier has its own specific loot table and is where the main loot comes from. For example, a Tier 5 raid will pull items from the `tier_5` loot table.
 
 ## Boss-Specific Loot Tables
-When [[ creating a raid boss | Raid Bosses [0.7.0]#Defining a Raid Boss ]], you have the option to set a specific loot table for the boss which is added onto the tiered loot table. The naming convention and location is up to you, but the official addons for Mega, Legendary and Mythicals are located at "cobblemonraiddens:raid/boss/name".
+When [[ creating a raid boss | Raid Bosses#Defining a Raid Boss ]], you have the option to set a specific loot table for the boss which is added onto the tiered loot table. The naming convention and location is up to you, but the official addons for Mega, Legendary and Mythicals are located at "cobblemonraiddens:raid/boss/name".
 
 In addition, you can also define whether this loot table will replace the raid pouch loot entirely by instead defining the loot table as:
 ```
