@@ -2,9 +2,11 @@
 Additional scripts and events can be defined by an addon mod. Events are triggered using Showdown's `>eval` trigger to send Javascript (not Typescript!) code as a string directly into the Showdown engine.
 
 ## Types of Events
-There are three types of event interfaces, depending on the purpose of the event.
+There are four types of event interfaces, depending on the purpose of the event.
 ### RaidEvent
-The RaidEvent is used for events that modify the Raid Instance, without modifying the battle state of each individual battle, such as the boss's HP and timer.
+The RaidEvent is used for events that modify the raid instance or a specific player in the raid instance, without modifying the battle state of each individual battle, such as the boss's HP and timer.
+### BroadcastingRaidEvent
+A RaidEvent which is run for each player in a raid instance.
 ### ShowdownEvent
 The usage of the basic ShowdownEvent can be confusing. It is meant to be used for either single-use events, or silent update events.
 Single-use events, such as most scripts, are only triggered one time in a raid instance to update the battle state and emit silent synchronisation events to all other battles.
