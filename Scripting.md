@@ -130,7 +130,7 @@ The old format for actions is still supported for actions prior to v0.10.0. Refe
 <details open>
 <summary>forme_change</summary>
 <pre><code>{
-    "type": "forme_change",                          // requires mega showdown for visual changes. must have a defined battle_form
+    "type": "forme_change",                          // requires mega showdown for visual changes. Refer to <span style="background-color:#f6f8fa; padding:10px; border-radius:6px; font-family:monospace; white-space:pre;"><a href="https://github.com/necro50n3/cobblemon-raiddens/wiki/Scripting#Forme-Changes" target="_blank">Forme Changes</a></span>
     "form": "Zygarde-Complete"                       // based on showdown name
 }
 </code></pre>
@@ -191,3 +191,8 @@ The old format for actions is still supported for actions prior to v0.10.0. Refe
 }
 </code></pre>
 </details>
+
+## Forme Changes
+In order to successfully create a forme change, you will also need to ensure a battle_form data entry for the forme change is present. [Mega Showdown](https://github.com/yajatkaul/CobblemonMegaShowdown/tree/main/common/src/main/resources/data/mega_showdown/mega_showdown/battle_form) supports all in-battle transformations, and [Raid Dens](https://github.com/necro50n3/cobblemon-raiddens/tree/master/common/src/main/resources/data/mega_showdown/mega_showdown/battle_form) adds some additional custom transformations for specific raid bosses. For any raid bosses not in either lists, you will need to create your own in the datapack.
+
+The name of the forme change follows Showdown's formatting. Refer to [Cobblemon Showdown](https://gitlab.com/cable-mc/cobblemon-showdown/-/blob/master/data/aliases.ts) for the correct names.
