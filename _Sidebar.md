@@ -12,10 +12,12 @@
   - [[ Raid Buckets ]]
   - [[ Scripting ]]
   - [[ Loot & Loot Tables ]]
-  - [[ Custom Events ]]
-  - [[ Showdown Events ]]
   - [[ Custom Raid Den Structures ]]
   - [[ Catch Rates ]]
+- **For Developers**
+  - [[ Custom Events ]]
+  - [[ Showdown Events ]]
+  - [[ Custom Registries ]]
 - **Archived**
   - [[ Raid Den Spawning [Pre-0.8.0] ]]
   - [[ Raid Bosses [Pre-0.7.0] ]]
