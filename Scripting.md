@@ -17,6 +17,8 @@ Scripts can be triggered with the following keys:
 - "after:X": The action is triggered once after X seconds.
 - "repeat:X": The action is triggered every X seconds.
 - "faint:X": The action is triggered when a player faints, up to X times (or set to -1 for no limit).
+- "boost:X": The action is triggered when a player raises their Pokemon's stats, up to X times (or set to -1 for no limit).
+- "unboost:X": The action is triggered when a player lowers the raid boss's stats, up to X times (or set to -1 for no limit).
 - "damage:0.X": The action is triggered when a player has dealt X0% HP in total to the raid boss, once per player.
 - "join:X": The action is triggered once after X players have joined the raid battle.
 - "join_repeat:X": The action is triggered after X players have joined the raid battle and for every player after that.
@@ -188,6 +190,18 @@ The old format for actions is still supported for actions prior to v0.10.0. Refe
     "type": "play_sound",
     "sound": "cobblemon:battle.pvw.default",
     "is_music": true                                 // whether the sound is music and should replace the current battle music, or a regular sound effect
+}
+</code></pre>
+</details>
+
+<details open>
+<summary>with_chance</summary>
+<pre><code>{
+    "type": "with_chance",
+    "chance": 0.5,
+    "scripts": [
+        { "type": "reset_stats", "target": "boss" }
+    ]
 }
 </code></pre>
 </details>
