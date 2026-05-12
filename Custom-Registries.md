@@ -33,9 +33,9 @@ You can apply different properties to the boss's aspects, the raid boss Pokemon 
 
 Default Entries:
 ```
-default: No changes.
-tera: Applies Mega Showdown's tera effect.
-dynamax: Applies Mega Showdown's dynamax effect and gives the reward Pokemon the max dynamax level (and gmax factor if the raid boss is also gmax).
-mega: Automatically applies the mega form aspect if not defined.
-shadow: Applies Shadowed Heart's shadow effect and converts the reward Pokemon into a Shadow Pokemon.
+default: No changes
+tera: Applies Mega Showdown's tera effect
+dynamax: Applies Mega Showdown's dynamax effect and gives the reward Pokemon the max dynamax level (and gmax factor if the raid boss is also gmax)
+mega: Automatically applies the mega form aspect if not defined
+shadow: Applies Shadowed Heart's shadow effect and converts the reward Pokemon into a Shadow Pokemon
 ```
