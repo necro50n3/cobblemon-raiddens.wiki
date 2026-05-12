@@ -25,3 +25,17 @@ survivor: Sorts players by who is still standing, and then random
 Register a Map decoder to transform a JSON object into a [[ Showdown Event|Showdown Events ]].
 
 For the default options, refer to [[ Scripting|Scripting#Actions ]].
+
+## Custom Raid Features/Gimmicks
+Register a RaidFeature interface to modify the raid boss and reward depending on the specific feature/gimmick present.
+
+You can apply different properties to the boss's aspects, the raid boss Pokemon itself and/or the the reward Pokemon the player receives.
+
+Default Entries:
+```
+default: No changes.
+tera: Applies Mega Showdown's tera effect.
+dynamax: Applies Mega Showdown's dynamax effect and gives the reward Pokemon the max dynamax level (and gmax factor if the raid boss is also gmax).
+mega: Automatically applies the mega form aspect if not defined.
+shadow: Applies Shadowed Heart's shadow effect and converts the reward Pokemon into a Shadow Pokemon.
+```
