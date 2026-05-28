@@ -108,6 +108,11 @@ Changing this config will only apply the change to newly generated raid dens.
 </details>
 
 <details closed>
+<summary>retry_failed_raids</summary>
+<pre><code>Whether players can retry failed raids.</code></pre>
+</details>
+
+<details closed>
 <summary>sync_rewards</summary>
 <pre><code>Whether the reward Pokemon attributes (IVs/Shiny/etc.) are synced between all players.
 Shiny raid bosses will appear shiny in the world if this is enabled.
