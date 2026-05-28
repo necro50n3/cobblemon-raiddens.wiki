@@ -85,6 +85,16 @@ If a dimension is not defined here, raid dens will not spawn in that dimension.<
 </details>
 
 <details closed>
+<summary>reset_mode</summary>
+<pre><code>The timer system raid dens use for resets.
+- GAME_TIME: Based on the in-game world time. Pauses when offline.
+- SYSTEM_TIME: Based on the computer's clock time. Continues when offline.
+- GLOBAL_GAME_TIME: Same as GAME_TIME but all raids reset at the same time.
+- GLOBAL_SYSTEM_TIME: Same as SYSTEM_TIME but all raids reset at the same time.
+</code></pre>
+</details>
+
+<details closed>
 <summary>reset_time</summary>
 <pre><code>The time in seconds before raids reset. Raid resets are based on the world's in-game time.</code></pre>
 </details>
