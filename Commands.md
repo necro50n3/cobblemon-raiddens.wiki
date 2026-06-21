@@ -49,6 +49,11 @@ You can reset the raid clears for either a player, a certain raid den, or a play
 
 Allows the command user (or a targeted player) to instantly clear the raid they are in. Primarily used for debugging and testing purposes.
 
+## Cycle Raids
+`Requires OP Level 2 or "cobblemonraiddens.command.cycleraids" Permission`
+
+Forces all raids to cycle. The timer reset mode must be set to `GLOBAL_GAME_TIME` or `GLOBAL_SYSTEM_TIME` for this to work.
+
 # Debug/Other Commands
 ## Refresh
 If you are stuck and unable to enter raids for any reason, you can use ``/crd refresh`` to refresh.
