@@ -206,6 +206,20 @@ The old format for actions is still supported for actions prior to v0.10.0. Refe
 </code></pre>
 </details>
 
+<details open>
+<summary>run_command</summary>
+<pre><code>{
+    "type": "run_command",
+    "target": "",
+    "command": "say hello"
+}
+</code></pre>
+
+The `command` field may have placeholders `%POS%` for the raid boss's position (note this does not include the dimension and the command must manually include that) and `%BOSS%` for the raid boss's entity id.
+
+The `target` field is optional but if it is set to `player` then the command will run once for each player in the raid. It also enables the `%PLAYER%` placeholder for each players' names.
+</details>
+
 ## Forme Changes
 In order to successfully create a forme change, you will also need to ensure a battle_form data entry for the forme change is present. [Mega Showdown](https://github.com/yajatkaul/CobblemonMegaShowdown/tree/main/common/src/main/resources/data/mega_showdown/mega_showdown/battle_form) supports all in-battle transformations, and [Raid Dens](https://github.com/necro50n3/cobblemon-raiddens/tree/master/common/src/main/resources/data/mega_showdown/mega_showdown/battle_form) adds some additional custom transformations for specific raid bosses. For any raid bosses not in either lists, you will need to create your own in the datapack.
 
