@@ -13,6 +13,7 @@
   - [[ Scripting ]]
   - [[ Loot & Loot Tables ]]
   - [[ Custom Raid Den Structures ]]
+  - [[ Custom Sounds ]]
   - [[ Catch Rates ]]
 - **For Developers**
   - [[ Custom Events ]]
