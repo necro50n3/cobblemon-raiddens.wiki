@@ -152,6 +152,23 @@ The shiny status is cached so players will not be able to reset the raid to rero
 <pre><code>The amount of energy needed for a Raid Shard to be able to be converted to a Raid Den Crystal.</code></pre>
 </details>
 
+<details closed>
+<summary>raid_cap</summary>
+<pre><code>The maximum number of raids that can occur simultaneously.</code></pre>
+</details>
+
+<details closed>
+<summary>raid_allocation</summary>
+<pre><code>How raid location allocation is determined.
+- spiral: Raids start at (0,0) and spiral outwards.
+- random: Raids start randomly in one of the nine closest available regions to (0,0).</code></pre>
+</details>
+
+<details closed>
+<summary>use_natural_ivs</summary>
+<pre><code>Whether the guaranteed IVs from raid bosses is natural or hyper trained.</code></pre>
+</details>
+
 ## Tier Config
 Each tier has its own config to configure various settings.
 
