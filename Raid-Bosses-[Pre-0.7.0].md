@@ -14,7 +14,8 @@
             "slash",
             "dragonclaw",
             "airslash"
-        ]
+        ],
+        "tera_type": "FIRE"                  // an optional override for the raid boss's tera type
     },
     "raid_tier": "TIER_FIVE",                // required
     "raid_type": "ROCK",                     // required. If the feature is set to TERA this also assigns the tera type
