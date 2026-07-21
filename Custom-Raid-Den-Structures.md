@@ -35,6 +35,16 @@ The position the raid boss will spawn in. Note that this should be the coordinat
 ### Player
 The position the player will spawn in. Note that this should be the coordinates AFTER the offset has been applied.
 
+## Optional NBT Parameters
+There are some additional optional parameters that let you further customise the raid den properties. These are not required for a functioning raid den.
+```
+"raid_pois": CompoundTag
+└── "scale_modifier": Double Tag
+```
+
+### Scale Modifier
+A final modifier to the raid boss's scale to adjust their size based on the size of the raid den. This is applied on top of the existing scaling algorithm.
+
 # Adding A New Structure
 Once you have created a valid structure, you must save the NBT under ``structure/raid_den/...``. It will not be registered unless it is part of the raid_den subfolder.
 
