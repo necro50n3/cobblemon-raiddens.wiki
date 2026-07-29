@@ -14,7 +14,8 @@
             "slash",
             "dragonclaw",
             "airslash"
-        ]
+        ],
+        "tera_type": "FIRE"                  // an optional override for the raid boss's tera type
     },
     "boss": {                                // properties that will only be applied to the raid boss. Uses same format as "pokemon"
         "min_perfect_ivs": 6,                // "species" is not required here
