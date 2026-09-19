@@ -6,6 +6,7 @@
   - [[ Raiding ]]
   - [[ Configuration ]]
   - [[ Commands ]]
+  - [[ Compatibilities ]]
 - **Customisation**
   - [[ Raid Bosses ]]
   - [[ Raid Den Keys ]]
