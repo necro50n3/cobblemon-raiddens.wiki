@@ -37,7 +37,7 @@ In addition, you can also define whether this loot table will replace the raid p
 </details>
 
 # Loot Functions
-There are three custom loot functions you can use for specific items.
+There are many custom loot functions you can use for specific items.
 ## Gem Function
 <details closed>
 <summary>Gem Function Format</summary>
@@ -53,6 +53,22 @@ There are three custom loot functions you can use for specific items.
 </code></pre>
 </details>
 The gem function will return one of the corresponding type gem for the raid type, or a random gem type for stellar raids.
+
+## TM Function
+<details closed>
+<summary>TM Function Format</summary>
+<pre><code>{
+  "type": "minecraft:item",
+  "functions": [
+    {
+      "function": "cobblemonraiddens:tm_type_function"
+    }
+  ],
+  "name": "minecraft:air"
+}
+</code></pre>
+</details>
+The TM function will return a random TM of the corresponding raid type, or a random TM for stellar raids.
 
 ## Tera Shard Function
 <details closed>
@@ -85,6 +101,39 @@ The tera shard function will return one of the corresponding type tera shard for
 </code></pre>
 </details>
 The max mushroom function is functionally identical to a max mushroom if Mega Showdown is installed. However, if MSD is not installed this will just not give any items instead of breaking the entire loot table.
+
+## Shadow Shards Function
+<details closed>
+<summary>Shadow Shards Function Format</summary>
+<pre><code>{
+  "type": "minecraft:item",
+  "functions": [
+    {
+      "function": "cobblemonraiddens:shadow_shards_function"
+    }
+  ],
+  "name": "minecraft:air"
+}
+</code></pre>
+</details>
+The shadow shards function is functionally identical to a shadow shard if Shadowed Hearts is installed. However, if SH is not installed this will just not give any items instead of breaking the entire loot table.
+
+## Scents Function
+<details closed>
+<summary>Scents Function Format</summary>
+<pre><code>{
+  "type": "minecraft:item",
+  "functions": [
+    {
+      "function": "cobblemonraiddens:scents_function"
+    }
+  ],
+  "name": "minecraft:air"
+}
+</code></pre>
+</details>
+The scents function is functionally identical to a random scent if Shadowed Hearts is installed. However, if SH is not installed this will just not give any items instead of breaking the entire loot table.
+
 
 # Loot Conditions
 ## Raid Pouch Loot Condition
