@@ -15,6 +15,7 @@
             "dragonclaw",
             "airslash"
         ],
+        "dmax_level": 0,                     // the raid boss's dynamax level
         "tera_type": "FIRE"                  // an optional override for the raid boss's tera type
     },
     "boss": {                                // properties that will only be applied to the raid boss. Uses same format as "pokemon"
