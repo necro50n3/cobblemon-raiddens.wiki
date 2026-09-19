@@ -106,3 +106,92 @@ You can set boss additions in order to edit existing or create variants of raid 
 </details>
 
 If you do not want variants to be created from a raid boss (i.e. mega evolution raid bosses), you can add them to the `cobblemonraiddens:additions_blacklist` boss tag. This will not prevent edits from boss additions, only the creation of variants.
+
+# Boss Moveset Builder
+Cobblemon 1.8 introduced the Moveset Builder feature which lets Pokemon generate with dynamic movesets. This feature has been further expanded for Raid Dens. This follows the same format as the `moves` field for a raid boss, but with expanded functionality. Raid Bosses without a `moves` field will now smartly select moves based on pre-set moveset builders.
+
+## Move Selectors
+In addition to Cobblemon's default move selectors, Raid Dens introduces a ton of new move selectors for better customisation of the moveset.
+<details closed>
+<summary>level_up_primary</summary>
+<pre><code>Selects the best move the Pokemon can learn by level up that matches its primary typing.</code></pre>
+</details>
+
+<details closed>
+<summary>level_up_secondary</summary>
+<pre><code>Selects the best move the Pokemon can learn by level up that matches its secondary typing.</code></pre>
+</details>
+
+<details closed>
+<summary>level_up_any</summary>
+<pre><code>Selects the best move the Pokemon can learn by level up.</code></pre>
+</details>
+
+<details closed>
+<summary>tm_primary</summary>
+<pre><code>Selects the best move the Pokemon can learn by TM that matches its primary typing.</code></pre>
+</details>
+
+<details closed>
+<summary>tm_secondary</summary>
+<pre><code>Selects the best move the Pokemon can learn by TM that matches its secondary typing.</code></pre>
+</details>
+
+<details closed>
+<summary>tm_any</summary>
+<pre><code>Selects the best move the Pokemon can learn by TM.</code></pre>
+</details>
+
+<details closed>
+<summary>move_primary</summary>
+<pre><code>Selects the best move the Pokemon can learn by level up or TM that matches its primary typing.</code></pre>
+</details>
+
+<details closed>
+<summary>move_secondary</summary>
+<pre><code>Selects the best move the Pokemon can learn by level up or TM that matches its secondary typing.</code></pre>
+</details>
+
+<details closed>
+<summary>move_any</summary>
+<pre><code>Selects the best move the Pokemon can learn by level up or TM.</code></pre>
+</details>
+
+<details closed>
+<summary>level_up_coverage</summary>
+<pre><code>Selects a random move (weighted by how good it is) the Pokemon can learn by level up that is a different type to the moves the Pokemon already knows.</code></pre>
+</details>
+
+<details closed>
+<summary>tm_coverage</summary>
+<pre><code>Selects a random move (weighted by how good it is) the Pokemon can learn by TM that is a different type to the moves the Pokemon already knows.</code></pre>
+</details>
+
+<details closed>
+<summary>move_coverage</summary>
+<pre><code>Selects a random move (weighted by how good it is) the Pokemon can learn by level up or TM that is a different type to the moves the Pokemon already knows.</code></pre>
+</details>
+
+<details closed>
+<summary>offensive_tm</summary>
+<pre><code>Selects a random move (weighted by how good it is) the Pokemon can learn by TM.</code></pre>
+</details>
+
+## Defining the Moveset Builder
+The `moves` field must be an array, and can support values for a list of strings or a singular string. For a list of strings, the moveset builder will use the first move selector, and only if it fails to select a move will it go to the next move selector in the list. You can also input specific move names to set that move slot.
+<details open>
+<summary>example</summary>
+<pre><code>{
+    "pokemon": {
+        ...
+        "moves": [
+            "flamethrower",                                           // specify a move
+            "level_up_secondary",                                     // specify a move selector
+            ["dragonclaw"],                                           // supports lists, with a primary selector and fallbacks
+            ["tm_coverage", "offensive_tm", "move_any"]               // the moveset builder will check tm_coverage -> offensive_tm -> move_any
+        ],
+        ...
+    },
+    ....
+}</code></pre>
+</details>
