@@ -107,6 +107,66 @@ You can set boss additions in order to edit existing or create variants of raid 
 
 If you do not want variants to be created from a raid boss (i.e. mega evolution raid bosses), you can add them to the `cobblemonraiddens:additions_blacklist` boss tag. This will not prevent edits from boss additions, only the creation of variants.
 
+# Raid Adventures
+You can convert a raid boss to a raid adventure by adding the `adventure` field into the raid boss json and providing a list of nodes.
+<details open>
+<summary>How to create a raid adventure</summary>
+<pre><code>data/cobblemonraiddens/raid/boss/example.json
+{
+    "pokemon": { ... },
+    ...
+    "adventure": [
+        {
+            "type": "raid",
+            "bosses": [ "@cobblemonraiddens:tier_three" ]
+        },
+        {
+            "type": "raid",
+            "bosses": [ "@cobblemonraiddens:tier_four" ]
+        }
+    ],
+    "key": "cobblemonraiddens:raidite"
+}
+</code></pre>
+</details>
+
+## Nodes
+There are three nodes available for raid adventures:
+<details>
+<summary>Raid Node</summary>
+The `can_catch` field toggles whether players are allowed to catch the raid boss from this node.
+
+The `bosses` field lists the available raid bosses that can be chosen. Supports raid tags with a `#` prefix and raid buckets with a `@` prefix.
+<pre><code>{
+    "type": "raid",
+    "can_catch": false,
+    "bosses": [
+        "cobblemonraiddens:charizard",
+        "@cobblemonraiddens:tier_five",
+        "#cobblemonraiddens:pikachu"
+    ]
+}
+</code></pre>
+</details>
+
+<details>
+<summary>Recover Node</summary>
+Fully heals the player's Pokemon. Useful if you want to make raid adventures less punishing.
+<pre><code>{
+    "type": "recover"
+}
+</code></pre>
+</details>
+
+<details>
+<summary>Boss Node</summary>
+Summons the final raid boss for the raid adventure. One is already added at the end of a raid adventure, but you can add additional nodes for multiple rounds.
+<pre><code>{
+    "type": "boss"
+}
+</code></pre>
+</details>
+
 # Boss Moveset Builder
 Cobblemon 1.8 introduced the Moveset Builder feature which lets Pokemon generate with dynamic movesets. This feature has been further expanded for Raid Dens. This follows the same format as the `moves` field for a raid boss, but with expanded functionality. Raid Bosses without a `moves` field will now smartly select moves based on pre-set moveset builders.
 
