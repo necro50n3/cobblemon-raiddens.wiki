@@ -17,6 +17,7 @@
   - [[ Custom Sounds ]]
   - [[ Catch Rates ]]
 - **For Developers**
+  - [[ Getting Started ]]
   - [[ Custom Events ]]
   - [[ Showdown Events ]]
   - [[ Custom Registries ]]
