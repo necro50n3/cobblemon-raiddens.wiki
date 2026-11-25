@@ -74,7 +74,9 @@
     "players_share_lives": false,
     "energy": 25,
     "required_damage": 0.0,
-    "catch_rate": 1.0
+    "catch_rate": 1.0,
+    "battle_format": "SINGLES",
+    "attacks_per_turn": -1
 }
 </code></pre>
 For more details on scripting, see [[ Scripting ]].
