@@ -288,6 +288,23 @@ If there are more players than max catches, the players will be randomly rolled 
 <pre><code>The base catch rate of the raid boss as a decimal.</code></pre>
 </details>
 
+<details closed>
+<summary>battle_format</summary>
+<pre><code>The battle format for the raid battle.
+- SINGLES: 1 active Pokemon.
+- DOUBLES: 2 active Pokemon.
+- TRIPLES: 3 active Pokemon.
+- QUADRUPLES: 4 active Pokemon.
+- PENTUPLES: 5 active Pokemon.
+- SEXTUPLES: 6 active Pokemon.
+- RAID: (Up to) 4 players with 1 active Pokemon each in the same battle.</code></pre>
+</details>
+
+<details closed>
+<summary>attacks_per_turn</summary>
+<pre><code>The number of attacks the raid boss makes in one turn. Set to -1 to scale based on the number of active Pokemon per-battle.</code></pre>
+</details>
+
 ## Conditions Config
 Defines what battle conditions are synced between raid battles. This is mostly only for adding custom moves and effects not in base Cobblemon.
 <details closed>
