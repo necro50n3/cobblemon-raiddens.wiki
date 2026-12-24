@@ -360,3 +360,36 @@ Defines what battle conditions are synced between raid battles. This is mostly o
 <summary>terrain</summary>
 <pre><code>List of terrains.</code></pre>
 </details>
+
+## Generator Config
+Configures the auto raid boss generator.
+<details closed>
+<summary>enabled</summary>
+<pre><code>Whether the auto raid generator is enabled.</code></pre>
+</details>
+
+<details closed>
+<summary>pokemon_whitelist</summary>
+<pre><code>A list of Pokémon species to whitelist from encounters.
+If this list is not empty, all other config filters are ignored.</code></pre>
+</details>
+
+<details closed>
+<summary>pokemon_blacklist</summary>
+<pre><code>A list of Pokémon species to blacklist from encounters.</code></pre>
+</details>
+
+<details closed>
+<summary>label_blacklist</summary>
+<pre><code>A list of Pokémon labels to blacklist from encounters.</code></pre>
+</details>
+
+<details closed>
+<summary>forms_list</summary>
+<pre><code>The list of forms to generate raids for.</code></pre>
+</details>
+
+<details closed>
+<summary>bst_threshold</summary>
+<pre><code>Tier definitions based on a Pokémon's Base Stat Total. Configurable by tier.</code></pre>
+</details>
