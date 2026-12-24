@@ -169,6 +169,35 @@ The shiny status is cached so players will not be able to reset the raid to rero
 <pre><code>Whether the guaranteed IVs from raid bosses is natural or hyper trained.</code></pre>
 </details>
 
+<details closed>
+<summary>player_invulnerability</summary>
+<pre><code>Whether players are invulnerable to damage in the raid dimension.
+WARNING: Player deaths in the raid dimension is not directly supported. Disable at your own risk.</code></pre>
+</details>
+
+<details closed>
+<summary>wish_uses</summary>
+<pre><code>How many times a Wishing Piece can be used on a Raid Crystal before next reset.</code></pre>
+</details>
+
+<details closed>
+<summary>obscure</summary>
+<pre><code>Whether the Jade/WTHIT preview for Raid Crystals should obscure the Pokemon icon and name.
+- ALWAYS: Always obscure the preview.
+- UNREGISTERED: Only obscure Pokemon unregistered in the Pokedex.
+- NEVER: Never obscure the preview.</code></pre>
+</details>
+
+<details closed>
+<summary>enable_raid_flare</summary>
+<pre><code>Whether Raid Flare's functionality is enabled. May cause incompatibility issues with some mods when used.</code></pre>
+</details>
+
+<details closed>
+<summary>scanner_radius</summary>
+<pre><code>The chunk radius that a raid scanner searches for raid crystals, i.e. 1 chunk = 16 blocks.</code></pre>
+</details>
+
 ## Tier Config
 Each tier has its own config to configure various settings.
 
