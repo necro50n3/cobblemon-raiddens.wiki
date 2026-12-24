@@ -17,6 +17,7 @@ Welcome to the Cobblemon Raid Dens Wiki!
   - [[ Custom Raid Den Structures ]]
   - [[ Custom Sounds ]]
   - [[ Catch Rates ]]
+  - [[ Raid Assisters ]]
 - **For Developers**
   - [[ Getting Started ]]
   - [[ Custom Events ]]
