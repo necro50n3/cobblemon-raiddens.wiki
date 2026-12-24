@@ -10,7 +10,8 @@ Raid Assisters can be locked in their data registry, preventing players from bei
 ## Raid NPCs
 <details open>
 <summary>Raid NPC Format</summary>
-<pre><code>{
+<pre><code>data/cobblemonraiddens/raid/npc/ash_ketchum.json
+{
     "npc": "cobblemon:ash_ketchum",
     "weight": 20.0,
     "min_tier": "TIER_ONE",
@@ -25,7 +26,8 @@ Raid NPCs will summon a Cobblemon NPC to assist players in the raid. The NPC mus
 ## Raid Trainers
 <details open>
 <summary>Raid Trainer Format</summary>
-<pre><code>{
+<pre><code>data/cobblemonraiddens/raid/npc/ash_ketchum.json
+{
     "trainer": "ash_ketchum",
     "weight": 20.0,
     "min_tier": "TIER_ONE",
